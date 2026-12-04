@@ -5,7 +5,7 @@ namespace LayoutAgent;
 
 /// <summary>General rules (brain\знания\правила_верстки and правила) for every assistant step, so a project with no client card still
 /// follows them (the technologist, 26.10.2026: a new client gets the general layout rules). The graph marks a rule «общее: да|нет» in its header.</summary>
-static class LayoutRules
+public static class LayoutRules
 {
     // vision and the sheet check get only this core in full, the other general rules as a list (coordinator 26.10.2026: ~116 KB is too much there)
     static readonly string[] Core =
