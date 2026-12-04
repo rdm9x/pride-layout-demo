@@ -1,0 +1,234 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1260" height="400" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#eef0f3"/>
+<text x="10" y="24" font-size="15" font-weight="600" fill="#1f2430">Лазер / фреза: рамка 0.5 мм</text>
+<svg x="10" y="36" width="400" height="360" viewBox="0 0 252.000 202.000" preserveAspectRatio="xMidYMin meet">
+<rect width="100%" height="100%" fill="#eef0f3"/>
+<g transform="translate(6.000 6.000)">
+<rect x="0" y="0" width="240.000" height="190.000" fill="#ffffff" stroke="#9aa1ad" stroke-width="0.500"/>
+<rect x="2.500" y="2.500" width="235.000" height="185.000" fill="none" stroke="#c9ced6" stroke-width="0.500" stroke-dasharray="2.000 2.000"/>
+<g id="print">
+<rect x="2.500" y="2.500" width="64.000" height="44.000" fill="#7aa6d8" fill-opacity="0.55"/>
+<rect x="4.500" y="4.500" width="60.000" height="40.000" fill="#7aa6d8" fill-opacity="0.85"/>
+<text x="34.500" y="23.180" font-size="8.800" text-anchor="middle" fill="#1f2430">A</text>
+<text x="34.500" y="32.860" font-size="6.600" text-anchor="middle" fill="#3b4250">60×40</text>
+<rect x="69.500" y="2.500" width="64.000" height="44.000" fill="#7aa6d8" fill-opacity="0.55"/>
+<rect x="71.500" y="4.500" width="60.000" height="40.000" fill="#7aa6d8" fill-opacity="0.85"/>
+<text x="101.500" y="23.180" font-size="8.800" text-anchor="middle" fill="#1f2430">A</text>
+<text x="101.500" y="32.860" font-size="6.600" text-anchor="middle" fill="#3b4250">60×40</text>
+<rect x="136.500" y="2.500" width="64.000" height="44.000" fill="#7aa6d8" fill-opacity="0.55"/>
+<rect x="138.500" y="4.500" width="60.000" height="40.000" fill="#7aa6d8" fill-opacity="0.85"/>
+<text x="168.500" y="23.180" font-size="8.800" text-anchor="middle" fill="#1f2430">A</text>
+<text x="168.500" y="32.860" font-size="6.600" text-anchor="middle" fill="#3b4250">60×40</text>
+<rect x="2.500" y="49.500" width="64.000" height="44.000" fill="#7aa6d8" fill-opacity="0.55"/>
+<rect x="4.500" y="51.500" width="60.000" height="40.000" fill="#7aa6d8" fill-opacity="0.85"/>
+<text x="34.500" y="70.180" font-size="8.800" text-anchor="middle" fill="#1f2430">A</text>
+<text x="34.500" y="79.860" font-size="6.600" text-anchor="middle" fill="#3b4250">60×40</text>
+<rect x="69.500" y="49.500" width="64.000" height="44.000" fill="#7aa6d8" fill-opacity="0.55"/>
+<rect x="71.500" y="51.500" width="60.000" height="40.000" fill="#7aa6d8" fill-opacity="0.85"/>
+<text x="101.500" y="70.180" font-size="8.800" text-anchor="middle" fill="#1f2430">A</text>
+<text x="101.500" y="79.860" font-size="6.600" text-anchor="middle" fill="#3b4250">60×40</text>
+<rect x="203.500" y="2.500" width="29.000" height="74.000" fill="#8cc9a1" fill-opacity="0.55"/>
+<rect x="205.500" y="4.500" width="25.000" height="70.000" fill="#8cc9a1" fill-opacity="0.85"/>
+<text x="218.000" y="38.650" font-size="5.667" text-anchor="middle" fill="#1f2430">C</text>
+<text x="218.000" y="44.883" font-size="4.250" text-anchor="middle" fill="#3b4250">70×25 ↻90°</text>
+<rect x="136.500" y="79.500" width="74.000" height="29.000" fill="#8cc9a1" fill-opacity="0.55"/>
+<rect x="138.500" y="81.500" width="70.000" height="25.000" fill="#8cc9a1" fill-opacity="0.85"/>
+<text x="173.500" y="93.175" font-size="5.500" text-anchor="middle" fill="#1f2430">C</text>
+<text x="173.500" y="99.225" font-size="4.125" text-anchor="middle" fill="#3b4250">70×25</text>
+<rect x="2.500" y="96.500" width="74.000" height="29.000" fill="#8cc9a1" fill-opacity="0.55"/>
+<rect x="4.500" y="98.500" width="70.000" height="25.000" fill="#8cc9a1" fill-opacity="0.85"/>
+<text x="39.500" y="110.175" font-size="5.500" text-anchor="middle" fill="#1f2430">C</text>
+<text x="39.500" y="116.225" font-size="4.125" text-anchor="middle" fill="#3b4250">70×25</text>
+<rect x="79.500" y="96.500" width="44.000" height="44.000" fill="#e8a87c" fill-opacity="0.55"/>
+<rect x="81.500" y="98.500" width="40.000" height="40.000" fill="#e8a87c" fill-opacity="0.85"/>
+<text x="101.500" y="117.180" font-size="8.800" text-anchor="middle" fill="#1f2430">B</text>
+<text x="101.500" y="126.860" font-size="6.600" text-anchor="middle" fill="#3b4250">40×40</text>
+<rect x="126.500" y="111.500" width="44.000" height="44.000" fill="#e8a87c" fill-opacity="0.55"/>
+<rect x="128.500" y="113.500" width="40.000" height="40.000" fill="#e8a87c" fill-opacity="0.85"/>
+<text x="148.500" y="132.180" font-size="8.800" text-anchor="middle" fill="#1f2430">B</text>
+<text x="148.500" y="141.860" font-size="6.600" text-anchor="middle" fill="#3b4250">40×40</text>
+<rect x="173.500" y="111.500" width="44.000" height="44.000" fill="#e8a87c" fill-opacity="0.55"/>
+<rect x="175.500" y="113.500" width="40.000" height="40.000" fill="#e8a87c" fill-opacity="0.85"/>
+<text x="195.500" y="132.180" font-size="8.800" text-anchor="middle" fill="#1f2430">B</text>
+<text x="195.500" y="141.860" font-size="6.600" text-anchor="middle" fill="#3b4250">40×40</text>
+<rect x="2.500" y="128.500" width="44.000" height="44.000" fill="#e8a87c" fill-opacity="0.55"/>
+<rect x="4.500" y="130.500" width="40.000" height="40.000" fill="#e8a87c" fill-opacity="0.85"/>
+<text x="24.500" y="149.180" font-size="8.800" text-anchor="middle" fill="#1f2430">B</text>
+<text x="24.500" y="158.860" font-size="6.600" text-anchor="middle" fill="#3b4250">40×40</text>
+</g>
+<g id="cut" fill="none" stroke="rgb(0,0,255)" stroke-width="0.500">
+<rect x="4.500" y="4.500" width="60.000" height="40.000"/>
+<rect x="71.500" y="4.500" width="60.000" height="40.000"/>
+<rect x="138.500" y="4.500" width="60.000" height="40.000"/>
+<rect x="4.500" y="51.500" width="60.000" height="40.000"/>
+<rect x="71.500" y="51.500" width="60.000" height="40.000"/>
+<rect x="205.500" y="4.500" width="25.000" height="70.000"/>
+<rect x="138.500" y="81.500" width="70.000" height="25.000"/>
+<rect x="4.500" y="98.500" width="70.000" height="25.000"/>
+<rect x="81.500" y="98.500" width="40.000" height="40.000"/>
+<rect x="128.500" y="113.500" width="40.000" height="40.000"/>
+<rect x="175.500" y="113.500" width="40.000" height="40.000"/>
+<rect x="4.500" y="130.500" width="40.000" height="40.000"/>
+</g>
+<g id="marks">
+<rect x="0.500" y="0.500" width="234.000" height="178.000" fill="none" stroke="#000" stroke-width="0.500"/>
+<text x="3.500" y="175.700" font-size="3.500" fill="#000">DEMO - СБ-0 - Лазер (RDWorks) - лист 1/1</text>
+</g>
+</g></svg>
+<text x="430" y="24" font-size="15" font-weight="600" fill="#1f2430">iEcho: круги Ø6 для камеры</text>
+<svg x="430" y="36" width="400" height="360" viewBox="0 0 252.000 227.000" preserveAspectRatio="xMidYMin meet">
+<rect width="100%" height="100%" fill="#eef0f3"/>
+<g transform="translate(6.000 6.000)">
+<rect x="0" y="0" width="240.000" height="215.000" fill="#ffffff" stroke="#9aa1ad" stroke-width="0.500"/>
+<rect x="9.000" y="9.000" width="222.000" height="197.000" fill="none" stroke="#c9ced6" stroke-width="0.500" stroke-dasharray="2.000 2.000"/>
+<g id="print">
+<rect x="9.000" y="9.000" width="64.000" height="44.000" fill="#7aa6d8" fill-opacity="0.55"/>
+<rect x="11.000" y="11.000" width="60.000" height="40.000" fill="#7aa6d8" fill-opacity="0.85"/>
+<text x="41.000" y="29.680" font-size="8.800" text-anchor="middle" fill="#1f2430">A</text>
+<text x="41.000" y="39.360" font-size="6.600" text-anchor="middle" fill="#3b4250">60×40</text>
+<rect x="76.000" y="9.000" width="64.000" height="44.000" fill="#7aa6d8" fill-opacity="0.55"/>
+<rect x="78.000" y="11.000" width="60.000" height="40.000" fill="#7aa6d8" fill-opacity="0.85"/>
+<text x="108.000" y="29.680" font-size="8.800" text-anchor="middle" fill="#1f2430">A</text>
+<text x="108.000" y="39.360" font-size="6.600" text-anchor="middle" fill="#3b4250">60×40</text>
+<rect x="143.000" y="9.000" width="64.000" height="44.000" fill="#7aa6d8" fill-opacity="0.55"/>
+<rect x="145.000" y="11.000" width="60.000" height="40.000" fill="#7aa6d8" fill-opacity="0.85"/>
+<text x="175.000" y="29.680" font-size="8.800" text-anchor="middle" fill="#1f2430">A</text>
+<text x="175.000" y="39.360" font-size="6.600" text-anchor="middle" fill="#3b4250">60×40</text>
+<rect x="9.000" y="56.000" width="64.000" height="44.000" fill="#7aa6d8" fill-opacity="0.55"/>
+<rect x="11.000" y="58.000" width="60.000" height="40.000" fill="#7aa6d8" fill-opacity="0.85"/>
+<text x="41.000" y="76.680" font-size="8.800" text-anchor="middle" fill="#1f2430">A</text>
+<text x="41.000" y="86.360" font-size="6.600" text-anchor="middle" fill="#3b4250">60×40</text>
+<rect x="76.000" y="56.000" width="64.000" height="44.000" fill="#7aa6d8" fill-opacity="0.55"/>
+<rect x="78.000" y="58.000" width="60.000" height="40.000" fill="#7aa6d8" fill-opacity="0.85"/>
+<text x="108.000" y="76.680" font-size="8.800" text-anchor="middle" fill="#1f2430">A</text>
+<text x="108.000" y="86.360" font-size="6.600" text-anchor="middle" fill="#3b4250">60×40</text>
+<rect x="143.000" y="56.000" width="74.000" height="29.000" fill="#8cc9a1" fill-opacity="0.55"/>
+<rect x="145.000" y="58.000" width="70.000" height="25.000" fill="#8cc9a1" fill-opacity="0.85"/>
+<text x="180.000" y="69.675" font-size="5.500" text-anchor="middle" fill="#1f2430">C</text>
+<text x="180.000" y="75.725" font-size="4.125" text-anchor="middle" fill="#3b4250">70×25</text>
+<rect x="143.000" y="88.000" width="74.000" height="29.000" fill="#8cc9a1" fill-opacity="0.55"/>
+<rect x="145.000" y="90.000" width="70.000" height="25.000" fill="#8cc9a1" fill-opacity="0.85"/>
+<text x="180.000" y="101.675" font-size="5.500" text-anchor="middle" fill="#1f2430">C</text>
+<text x="180.000" y="107.725" font-size="4.125" text-anchor="middle" fill="#3b4250">70×25</text>
+<rect x="9.000" y="103.000" width="74.000" height="29.000" fill="#8cc9a1" fill-opacity="0.55"/>
+<rect x="11.000" y="105.000" width="70.000" height="25.000" fill="#8cc9a1" fill-opacity="0.85"/>
+<text x="46.000" y="116.675" font-size="5.500" text-anchor="middle" fill="#1f2430">C</text>
+<text x="46.000" y="122.725" font-size="4.125" text-anchor="middle" fill="#3b4250">70×25</text>
+<rect x="86.000" y="103.000" width="44.000" height="44.000" fill="#e8a87c" fill-opacity="0.55"/>
+<rect x="88.000" y="105.000" width="40.000" height="40.000" fill="#e8a87c" fill-opacity="0.85"/>
+<text x="108.000" y="123.680" font-size="8.800" text-anchor="middle" fill="#1f2430">B</text>
+<text x="108.000" y="133.360" font-size="6.600" text-anchor="middle" fill="#3b4250">40×40</text>
+<rect x="133.000" y="120.000" width="44.000" height="44.000" fill="#e8a87c" fill-opacity="0.55"/>
+<rect x="135.000" y="122.000" width="40.000" height="40.000" fill="#e8a87c" fill-opacity="0.85"/>
+<text x="155.000" y="140.680" font-size="8.800" text-anchor="middle" fill="#1f2430">B</text>
+<text x="155.000" y="150.360" font-size="6.600" text-anchor="middle" fill="#3b4250">40×40</text>
+<rect x="180.000" y="120.000" width="44.000" height="44.000" fill="#e8a87c" fill-opacity="0.55"/>
+<rect x="182.000" y="122.000" width="40.000" height="40.000" fill="#e8a87c" fill-opacity="0.85"/>
+<text x="202.000" y="140.680" font-size="8.800" text-anchor="middle" fill="#1f2430">B</text>
+<text x="202.000" y="150.360" font-size="6.600" text-anchor="middle" fill="#3b4250">40×40</text>
+<rect x="9.000" y="135.000" width="44.000" height="44.000" fill="#e8a87c" fill-opacity="0.55"/>
+<rect x="11.000" y="137.000" width="40.000" height="40.000" fill="#e8a87c" fill-opacity="0.85"/>
+<text x="31.000" y="155.680" font-size="8.800" text-anchor="middle" fill="#1f2430">B</text>
+<text x="31.000" y="165.360" font-size="6.600" text-anchor="middle" fill="#3b4250">40×40</text>
+</g>
+<g id="cut" fill="none" stroke="rgb(255,0,0)" stroke-width="0.500">
+<rect x="11.000" y="11.000" width="60.000" height="40.000"/>
+<rect x="78.000" y="11.000" width="60.000" height="40.000"/>
+<rect x="145.000" y="11.000" width="60.000" height="40.000"/>
+<rect x="11.000" y="58.000" width="60.000" height="40.000"/>
+<rect x="78.000" y="58.000" width="60.000" height="40.000"/>
+<rect x="145.000" y="58.000" width="70.000" height="25.000"/>
+<rect x="145.000" y="90.000" width="70.000" height="25.000"/>
+<rect x="11.000" y="105.000" width="70.000" height="25.000"/>
+<rect x="88.000" y="105.000" width="40.000" height="40.000"/>
+<rect x="135.000" y="122.000" width="40.000" height="40.000"/>
+<rect x="182.000" y="122.000" width="40.000" height="40.000"/>
+<rect x="11.000" y="137.000" width="40.000" height="40.000"/>
+</g>
+<g id="marks">
+<circle cx="3.000" cy="3.000" r="3.000" fill="#000"/>
+<circle cx="230.000" cy="3.000" r="3.000" fill="#000"/>
+<circle cx="3.000" cy="189.000" r="3.000" fill="#000"/>
+<circle cx="230.000" cy="189.000" r="3.000" fill="#000"/>
+<text x="10.000" y="182.200" font-size="3.500" fill="#000">DEMO - СБ-0 - Раскройщик iEcho TK4S3216 - лист 1/1</text>
+</g>
+</g></svg>
+<text x="850" y="24" font-size="15" font-weight="600" fill="#1f2430">Mimaki FineCut: уголки</text>
+<svg x="850" y="36" width="400" height="360" viewBox="0 0 212.000 282.000" preserveAspectRatio="xMidYMin meet">
+<rect width="100%" height="100%" fill="#eef0f3"/>
+<g transform="translate(6.000 6.000)">
+<rect x="0" y="0" width="200.000" height="270.000" fill="#ffffff" stroke="#9aa1ad" stroke-width="0.500"/>
+<rect x="17.000" y="17.000" width="166.000" height="236.000" fill="none" stroke="#c9ced6" stroke-width="0.500" stroke-dasharray="2.000 2.000"/>
+<g id="print">
+<rect x="17.000" y="17.000" width="64.000" height="44.000" fill="#7aa6d8" fill-opacity="0.55"/>
+<rect x="19.000" y="19.000" width="60.000" height="40.000" fill="#7aa6d8" fill-opacity="0.85"/>
+<text x="49.000" y="37.680" font-size="8.800" text-anchor="middle" fill="#1f2430">A</text>
+<text x="49.000" y="47.360" font-size="6.600" text-anchor="middle" fill="#3b4250">60×40</text>
+<rect x="84.000" y="17.000" width="64.000" height="44.000" fill="#7aa6d8" fill-opacity="0.55"/>
+<rect x="86.000" y="19.000" width="60.000" height="40.000" fill="#7aa6d8" fill-opacity="0.85"/>
+<text x="116.000" y="37.680" font-size="8.800" text-anchor="middle" fill="#1f2430">A</text>
+<text x="116.000" y="47.360" font-size="6.600" text-anchor="middle" fill="#3b4250">60×40</text>
+<rect x="17.000" y="64.000" width="64.000" height="44.000" fill="#7aa6d8" fill-opacity="0.55"/>
+<rect x="19.000" y="66.000" width="60.000" height="40.000" fill="#7aa6d8" fill-opacity="0.85"/>
+<text x="49.000" y="84.680" font-size="8.800" text-anchor="middle" fill="#1f2430">A</text>
+<text x="49.000" y="94.360" font-size="6.600" text-anchor="middle" fill="#3b4250">60×40</text>
+<rect x="84.000" y="64.000" width="64.000" height="44.000" fill="#7aa6d8" fill-opacity="0.55"/>
+<rect x="86.000" y="66.000" width="60.000" height="40.000" fill="#7aa6d8" fill-opacity="0.85"/>
+<text x="116.000" y="84.680" font-size="8.800" text-anchor="middle" fill="#1f2430">A</text>
+<text x="116.000" y="94.360" font-size="6.600" text-anchor="middle" fill="#3b4250">60×40</text>
+<rect x="17.000" y="111.000" width="64.000" height="44.000" fill="#7aa6d8" fill-opacity="0.55"/>
+<rect x="19.000" y="113.000" width="60.000" height="40.000" fill="#7aa6d8" fill-opacity="0.85"/>
+<text x="49.000" y="131.680" font-size="8.800" text-anchor="middle" fill="#1f2430">A</text>
+<text x="49.000" y="141.360" font-size="6.600" text-anchor="middle" fill="#3b4250">60×40</text>
+<rect x="151.000" y="17.000" width="29.000" height="74.000" fill="#8cc9a1" fill-opacity="0.55"/>
+<rect x="153.000" y="19.000" width="25.000" height="70.000" fill="#8cc9a1" fill-opacity="0.85"/>
+<text x="165.500" y="53.150" font-size="5.667" text-anchor="middle" fill="#1f2430">C</text>
+<text x="165.500" y="59.383" font-size="4.250" text-anchor="middle" fill="#3b4250">70×25 ↻90°</text>
+<rect x="84.000" y="111.000" width="74.000" height="29.000" fill="#8cc9a1" fill-opacity="0.55"/>
+<rect x="86.000" y="113.000" width="70.000" height="25.000" fill="#8cc9a1" fill-opacity="0.85"/>
+<text x="121.000" y="124.675" font-size="5.500" text-anchor="middle" fill="#1f2430">C</text>
+<text x="121.000" y="130.725" font-size="4.125" text-anchor="middle" fill="#3b4250">70×25</text>
+<rect x="84.000" y="143.000" width="74.000" height="29.000" fill="#8cc9a1" fill-opacity="0.55"/>
+<rect x="86.000" y="145.000" width="70.000" height="25.000" fill="#8cc9a1" fill-opacity="0.85"/>
+<text x="121.000" y="156.675" font-size="5.500" text-anchor="middle" fill="#1f2430">C</text>
+<text x="121.000" y="162.725" font-size="4.125" text-anchor="middle" fill="#3b4250">70×25</text>
+<rect x="17.000" y="158.000" width="44.000" height="44.000" fill="#e8a87c" fill-opacity="0.55"/>
+<rect x="19.000" y="160.000" width="40.000" height="40.000" fill="#e8a87c" fill-opacity="0.85"/>
+<text x="39.000" y="178.680" font-size="8.800" text-anchor="middle" fill="#1f2430">B</text>
+<text x="39.000" y="188.360" font-size="6.600" text-anchor="middle" fill="#3b4250">40×40</text>
+<rect x="64.000" y="175.000" width="44.000" height="44.000" fill="#e8a87c" fill-opacity="0.55"/>
+<rect x="66.000" y="177.000" width="40.000" height="40.000" fill="#e8a87c" fill-opacity="0.85"/>
+<text x="86.000" y="195.680" font-size="8.800" text-anchor="middle" fill="#1f2430">B</text>
+<text x="86.000" y="205.360" font-size="6.600" text-anchor="middle" fill="#3b4250">40×40</text>
+<rect x="111.000" y="175.000" width="44.000" height="44.000" fill="#e8a87c" fill-opacity="0.55"/>
+<rect x="113.000" y="177.000" width="40.000" height="40.000" fill="#e8a87c" fill-opacity="0.85"/>
+<text x="133.000" y="195.680" font-size="8.800" text-anchor="middle" fill="#1f2430">B</text>
+<text x="133.000" y="205.360" font-size="6.600" text-anchor="middle" fill="#3b4250">40×40</text>
+<rect x="17.000" y="205.000" width="44.000" height="44.000" fill="#e8a87c" fill-opacity="0.55"/>
+<rect x="19.000" y="207.000" width="40.000" height="40.000" fill="#e8a87c" fill-opacity="0.85"/>
+<text x="39.000" y="225.680" font-size="8.800" text-anchor="middle" fill="#1f2430">B</text>
+<text x="39.000" y="235.360" font-size="6.600" text-anchor="middle" fill="#3b4250">40×40</text>
+</g>
+<g id="cut" fill="none" stroke="rgb(255,0,255)" stroke-width="0.500">
+<rect x="19.000" y="19.000" width="60.000" height="40.000"/>
+<rect x="86.000" y="19.000" width="60.000" height="40.000"/>
+<rect x="19.000" y="66.000" width="60.000" height="40.000"/>
+<rect x="86.000" y="66.000" width="60.000" height="40.000"/>
+<rect x="19.000" y="113.000" width="60.000" height="40.000"/>
+<rect x="153.000" y="19.000" width="25.000" height="70.000"/>
+<rect x="86.000" y="113.000" width="70.000" height="25.000"/>
+<rect x="86.000" y="145.000" width="70.000" height="25.000"/>
+<rect x="19.000" y="160.000" width="40.000" height="40.000"/>
+<rect x="66.000" y="177.000" width="40.000" height="40.000"/>
+<rect x="113.000" y="177.000" width="40.000" height="40.000"/>
+<rect x="19.000" y="207.000" width="40.000" height="40.000"/>
+</g>
+<g id="marks">
+<polyline points="0.000,15.000 15.000,15.000 15.000,0.000" fill="none" stroke="#000" stroke-width="1.000" stroke-linecap="square"/>
+<polyline points="197.000,15.000 182.000,15.000 182.000,0.000" fill="none" stroke="#000" stroke-width="1.000" stroke-linecap="square"/>
+<polyline points="0.000,255.000 15.000,255.000 15.000,270.000" fill="none" stroke="#000" stroke-width="1.000" stroke-linecap="square"/>
+<polyline points="197.000,255.000 182.000,255.000 182.000,270.000" fill="none" stroke="#000" stroke-width="1.000" stroke-linecap="square"/>
+<text x="18.000" y="252.200" font-size="3.500" fill="#000">DEMO - СБ-0 - Плоттер Mimaki CG-130AR - лист 1/1</text>
+</g>
+</g></svg>
+</svg>

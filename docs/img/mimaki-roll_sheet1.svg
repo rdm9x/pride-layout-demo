@@ -1,0 +1,573 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1124" height="1019" viewBox="0 0 1297.709 1176.982" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#eef0f3"/>
+<text x="13.855" y="34.636" font-size="19.916" font-weight="600" fill="#1f2430">Плоттер Mimaki CG-130AR · наклейки на рулоне самоклейки</text>
+<text x="13.855" y="60.036" font-size="15.586" fill="#5b6270">рулон 1270 × 1080 (по факту) мм · копий: 112 · лист 1/1 · заполнение 80.2%</text>
+<g transform="translate(13.855 83.127)">
+<rect x="0" y="0" width="1270.000" height="1080.000" fill="#ffffff" stroke="#9aa1ad" stroke-width="1.155"/>
+<rect x="17.000" y="17.000" width="1236.000" height="1046.000" fill="none" stroke="#c9ced6" stroke-width="1.155" stroke-dasharray="4.618 4.618"/>
+<g id="print">
+<rect x="17.000" y="17.000" width="424.000" height="264.000" fill="#7aa6d8" fill-opacity="0.55"/>
+<rect x="19.000" y="19.000" width="420.000" height="260.000" fill="#7aa6d8" fill-opacity="0.85"/>
+<text x="229.000" y="144.844" font-size="27.709" text-anchor="middle" fill="#1f2430">Наклейка на витрину</text>
+<text x="229.000" y="175.324" font-size="20.782" text-anchor="middle" fill="#3b4250">420×260</text>
+<rect x="443.000" y="17.000" width="424.000" height="264.000" fill="#7aa6d8" fill-opacity="0.55"/>
+<rect x="445.000" y="19.000" width="420.000" height="260.000" fill="#7aa6d8" fill-opacity="0.85"/>
+<text x="655.000" y="144.844" font-size="27.709" text-anchor="middle" fill="#1f2430">Наклейка на витрину</text>
+<text x="655.000" y="175.324" font-size="20.782" text-anchor="middle" fill="#3b4250">420×260</text>
+<rect x="869.000" y="17.000" width="214.000" height="64.000" fill="#8cc9a1" fill-opacity="0.55"/>
+<rect x="871.000" y="19.000" width="210.000" height="60.000" fill="#8cc9a1" fill-opacity="0.85"/>
+<text x="976.000" y="47.020" font-size="13.200" text-anchor="middle" fill="#1f2430">Этикетка банки</text>
+<text x="976.000" y="61.540" font-size="9.900" text-anchor="middle" fill="#3b4250">210×60</text>
+<rect x="869.000" y="83.000" width="214.000" height="64.000" fill="#8cc9a1" fill-opacity="0.55"/>
+<rect x="871.000" y="85.000" width="210.000" height="60.000" fill="#8cc9a1" fill-opacity="0.85"/>
+<text x="976.000" y="113.020" font-size="13.200" text-anchor="middle" fill="#1f2430">Этикетка банки</text>
+<text x="976.000" y="127.540" font-size="9.900" text-anchor="middle" fill="#3b4250">210×60</text>
+<rect x="869.000" y="149.000" width="214.000" height="64.000" fill="#8cc9a1" fill-opacity="0.55"/>
+<rect x="871.000" y="151.000" width="210.000" height="60.000" fill="#8cc9a1" fill-opacity="0.85"/>
+<text x="976.000" y="179.020" font-size="13.200" text-anchor="middle" fill="#1f2430">Этикетка банки</text>
+<text x="976.000" y="193.540" font-size="9.900" text-anchor="middle" fill="#3b4250">210×60</text>
+<rect x="1085.000" y="17.000" width="64.000" height="214.000" fill="#8cc9a1" fill-opacity="0.55"/>
+<rect x="1087.000" y="19.000" width="60.000" height="210.000" fill="#8cc9a1" fill-opacity="0.85"/>
+<rect x="1151.000" y="17.000" width="64.000" height="214.000" fill="#8cc9a1" fill-opacity="0.55"/>
+<rect x="1153.000" y="19.000" width="60.000" height="210.000" fill="#8cc9a1" fill-opacity="0.85"/>
+<rect x="869.000" y="215.000" width="214.000" height="64.000" fill="#8cc9a1" fill-opacity="0.55"/>
+<rect x="871.000" y="217.000" width="210.000" height="60.000" fill="#8cc9a1" fill-opacity="0.85"/>
+<text x="976.000" y="245.020" font-size="13.200" text-anchor="middle" fill="#1f2430">Этикетка банки</text>
+<text x="976.000" y="259.540" font-size="9.900" text-anchor="middle" fill="#3b4250">210×60</text>
+<rect x="869.000" y="281.000" width="214.000" height="64.000" fill="#8cc9a1" fill-opacity="0.55"/>
+<rect x="871.000" y="283.000" width="210.000" height="60.000" fill="#8cc9a1" fill-opacity="0.85"/>
+<text x="976.000" y="311.020" font-size="13.200" text-anchor="middle" fill="#1f2430">Этикетка банки</text>
+<text x="976.000" y="325.540" font-size="9.900" text-anchor="middle" fill="#3b4250">210×60</text>
+<rect x="17.000" y="283.000" width="214.000" height="64.000" fill="#8cc9a1" fill-opacity="0.55"/>
+<rect x="19.000" y="285.000" width="210.000" height="60.000" fill="#8cc9a1" fill-opacity="0.85"/>
+<text x="124.000" y="313.020" font-size="13.200" text-anchor="middle" fill="#1f2430">Этикетка банки</text>
+<text x="124.000" y="327.540" font-size="9.900" text-anchor="middle" fill="#3b4250">210×60</text>
+<rect x="233.000" y="283.000" width="214.000" height="64.000" fill="#8cc9a1" fill-opacity="0.55"/>
+<rect x="235.000" y="285.000" width="210.000" height="60.000" fill="#8cc9a1" fill-opacity="0.85"/>
+<text x="340.000" y="313.020" font-size="13.200" text-anchor="middle" fill="#1f2430">Этикетка банки</text>
+<text x="340.000" y="327.540" font-size="9.900" text-anchor="middle" fill="#3b4250">210×60</text>
+<rect x="449.000" y="283.000" width="214.000" height="64.000" fill="#8cc9a1" fill-opacity="0.55"/>
+<rect x="451.000" y="285.000" width="210.000" height="60.000" fill="#8cc9a1" fill-opacity="0.85"/>
+<text x="556.000" y="313.020" font-size="13.200" text-anchor="middle" fill="#1f2430">Этикетка банки</text>
+<text x="556.000" y="327.540" font-size="9.900" text-anchor="middle" fill="#3b4250">210×60</text>
+<rect x="665.000" y="347.000" width="214.000" height="64.000" fill="#8cc9a1" fill-opacity="0.55"/>
+<rect x="667.000" y="349.000" width="210.000" height="60.000" fill="#8cc9a1" fill-opacity="0.85"/>
+<text x="772.000" y="377.020" font-size="13.200" text-anchor="middle" fill="#1f2430">Этикетка банки</text>
+<text x="772.000" y="391.540" font-size="9.900" text-anchor="middle" fill="#3b4250">210×60</text>
+<rect x="881.000" y="347.000" width="214.000" height="64.000" fill="#8cc9a1" fill-opacity="0.55"/>
+<rect x="883.000" y="349.000" width="210.000" height="60.000" fill="#8cc9a1" fill-opacity="0.85"/>
+<text x="988.000" y="377.020" font-size="13.200" text-anchor="middle" fill="#1f2430">Этикетка банки</text>
+<text x="988.000" y="391.540" font-size="9.900" text-anchor="middle" fill="#3b4250">210×60</text>
+<rect x="17.000" y="349.000" width="214.000" height="64.000" fill="#8cc9a1" fill-opacity="0.55"/>
+<rect x="19.000" y="351.000" width="210.000" height="60.000" fill="#8cc9a1" fill-opacity="0.85"/>
+<text x="124.000" y="379.020" font-size="13.200" text-anchor="middle" fill="#1f2430">Этикетка банки</text>
+<text x="124.000" y="393.540" font-size="9.900" text-anchor="middle" fill="#3b4250">210×60</text>
+<rect x="233.000" y="349.000" width="214.000" height="64.000" fill="#8cc9a1" fill-opacity="0.55"/>
+<rect x="235.000" y="351.000" width="210.000" height="60.000" fill="#8cc9a1" fill-opacity="0.85"/>
+<text x="340.000" y="379.020" font-size="13.200" text-anchor="middle" fill="#1f2430">Этикетка банки</text>
+<text x="340.000" y="393.540" font-size="9.900" text-anchor="middle" fill="#3b4250">210×60</text>
+<rect x="449.000" y="349.000" width="214.000" height="64.000" fill="#8cc9a1" fill-opacity="0.55"/>
+<rect x="451.000" y="351.000" width="210.000" height="60.000" fill="#8cc9a1" fill-opacity="0.85"/>
+<text x="556.000" y="379.020" font-size="13.200" text-anchor="middle" fill="#1f2430">Этикетка банки</text>
+<text x="556.000" y="393.540" font-size="9.900" text-anchor="middle" fill="#3b4250">210×60</text>
+<rect x="1097.000" y="233.000" width="64.000" height="214.000" fill="#8cc9a1" fill-opacity="0.55"/>
+<rect x="1099.000" y="235.000" width="60.000" height="210.000" fill="#8cc9a1" fill-opacity="0.85"/>
+<rect x="1163.000" y="233.000" width="84.000" height="124.000" fill="#e8a87c" fill-opacity="0.55"/>
+<rect x="1165.000" y="235.000" width="80.000" height="120.000" fill="#e8a87c" fill-opacity="0.85"/>
+<text x="1205.000" y="293.725" font-size="8.500" text-anchor="middle" fill="#1f2430">Стикер «Кофейня»</text>
+<text x="1205.000" y="303.075" font-size="6.375" text-anchor="middle" fill="#3b4250">120×80 ↻90°</text>
+<rect x="1163.000" y="359.000" width="84.000" height="124.000" fill="#e8a87c" fill-opacity="0.55"/>
+<rect x="1165.000" y="361.000" width="80.000" height="120.000" fill="#e8a87c" fill-opacity="0.85"/>
+<text x="1205.000" y="419.725" font-size="8.500" text-anchor="middle" fill="#1f2430">Стикер «Кофейня»</text>
+<text x="1205.000" y="429.075" font-size="6.375" text-anchor="middle" fill="#3b4250">120×80 ↻90°</text>
+<rect x="665.000" y="413.000" width="124.000" height="84.000" fill="#e8a87c" fill-opacity="0.55"/>
+<rect x="667.000" y="415.000" width="120.000" height="80.000" fill="#e8a87c" fill-opacity="0.85"/>
+<text x="727.000" y="453.087" font-size="12.750" text-anchor="middle" fill="#1f2430">Стикер «Кофейня»</text>
+<text x="727.000" y="467.113" font-size="9.562" text-anchor="middle" fill="#3b4250">120×80</text>
+<rect x="791.000" y="413.000" width="124.000" height="84.000" fill="#e8a87c" fill-opacity="0.55"/>
+<rect x="793.000" y="415.000" width="120.000" height="80.000" fill="#e8a87c" fill-opacity="0.85"/>
+<text x="853.000" y="453.087" font-size="12.750" text-anchor="middle" fill="#1f2430">Стикер «Кофейня»</text>
+<text x="853.000" y="467.113" font-size="9.562" text-anchor="middle" fill="#3b4250">120×80</text>
+<rect x="917.000" y="413.000" width="124.000" height="84.000" fill="#e8a87c" fill-opacity="0.55"/>
+<rect x="919.000" y="415.000" width="120.000" height="80.000" fill="#e8a87c" fill-opacity="0.85"/>
+<text x="979.000" y="453.087" font-size="12.750" text-anchor="middle" fill="#1f2430">Стикер «Кофейня»</text>
+<text x="979.000" y="467.113" font-size="9.562" text-anchor="middle" fill="#3b4250">120×80</text>
+<rect x="17.000" y="415.000" width="124.000" height="84.000" fill="#e8a87c" fill-opacity="0.55"/>
+<rect x="19.000" y="417.000" width="120.000" height="80.000" fill="#e8a87c" fill-opacity="0.85"/>
+<text x="79.000" y="455.087" font-size="12.750" text-anchor="middle" fill="#1f2430">Стикер «Кофейня»</text>
+<text x="79.000" y="469.113" font-size="9.562" text-anchor="middle" fill="#3b4250">120×80</text>
+<rect x="143.000" y="415.000" width="124.000" height="84.000" fill="#e8a87c" fill-opacity="0.55"/>
+<rect x="145.000" y="417.000" width="120.000" height="80.000" fill="#e8a87c" fill-opacity="0.85"/>
+<text x="205.000" y="455.087" font-size="12.750" text-anchor="middle" fill="#1f2430">Стикер «Кофейня»</text>
+<text x="205.000" y="469.113" font-size="9.562" text-anchor="middle" fill="#3b4250">120×80</text>
+<rect x="269.000" y="415.000" width="124.000" height="84.000" fill="#e8a87c" fill-opacity="0.55"/>
+<rect x="271.000" y="417.000" width="120.000" height="80.000" fill="#e8a87c" fill-opacity="0.85"/>
+<text x="331.000" y="455.087" font-size="12.750" text-anchor="middle" fill="#1f2430">Стикер «Кофейня»</text>
+<text x="331.000" y="469.113" font-size="9.562" text-anchor="middle" fill="#3b4250">120×80</text>
+<rect x="395.000" y="415.000" width="124.000" height="84.000" fill="#e8a87c" fill-opacity="0.55"/>
+<rect x="397.000" y="417.000" width="120.000" height="80.000" fill="#e8a87c" fill-opacity="0.85"/>
+<text x="457.000" y="455.087" font-size="12.750" text-anchor="middle" fill="#1f2430">Стикер «Кофейня»</text>
+<text x="457.000" y="469.113" font-size="9.562" text-anchor="middle" fill="#3b4250">120×80</text>
+<rect x="521.000" y="415.000" width="124.000" height="84.000" fill="#e8a87c" fill-opacity="0.55"/>
+<rect x="523.000" y="417.000" width="120.000" height="80.000" fill="#e8a87c" fill-opacity="0.85"/>
+<text x="583.000" y="455.087" font-size="12.750" text-anchor="middle" fill="#1f2430">Стикер «Кофейня»</text>
+<text x="583.000" y="469.113" font-size="9.562" text-anchor="middle" fill="#3b4250">120×80</text>
+<rect x="1043.000" y="485.000" width="124.000" height="84.000" fill="#e8a87c" fill-opacity="0.55"/>
+<rect x="1045.000" y="487.000" width="120.000" height="80.000" fill="#e8a87c" fill-opacity="0.85"/>
+<text x="1105.000" y="525.087" font-size="12.750" text-anchor="middle" fill="#1f2430">Стикер «Кофейня»</text>
+<text x="1105.000" y="539.112" font-size="9.562" text-anchor="middle" fill="#3b4250">120×80</text>
+<rect x="647.000" y="499.000" width="124.000" height="84.000" fill="#e8a87c" fill-opacity="0.55"/>
+<rect x="649.000" y="501.000" width="120.000" height="80.000" fill="#e8a87c" fill-opacity="0.85"/>
+<text x="709.000" y="539.087" font-size="12.750" text-anchor="middle" fill="#1f2430">Стикер «Кофейня»</text>
+<text x="709.000" y="553.112" font-size="9.562" text-anchor="middle" fill="#3b4250">120×80</text>
+<rect x="773.000" y="499.000" width="124.000" height="84.000" fill="#e8a87c" fill-opacity="0.55"/>
+<rect x="775.000" y="501.000" width="120.000" height="80.000" fill="#e8a87c" fill-opacity="0.85"/>
+<text x="835.000" y="539.087" font-size="12.750" text-anchor="middle" fill="#1f2430">Стикер «Кофейня»</text>
+<text x="835.000" y="553.112" font-size="9.562" text-anchor="middle" fill="#3b4250">120×80</text>
+<rect x="899.000" y="499.000" width="124.000" height="84.000" fill="#e8a87c" fill-opacity="0.55"/>
+<rect x="901.000" y="501.000" width="120.000" height="80.000" fill="#e8a87c" fill-opacity="0.85"/>
+<text x="961.000" y="539.087" font-size="12.750" text-anchor="middle" fill="#1f2430">Стикер «Кофейня»</text>
+<text x="961.000" y="553.112" font-size="9.562" text-anchor="middle" fill="#3b4250">120×80</text>
+<rect x="17.000" y="501.000" width="124.000" height="84.000" fill="#e8a87c" fill-opacity="0.55"/>
+<rect x="19.000" y="503.000" width="120.000" height="80.000" fill="#e8a87c" fill-opacity="0.85"/>
+<text x="79.000" y="541.087" font-size="12.750" text-anchor="middle" fill="#1f2430">Стикер «Кофейня»</text>
+<text x="79.000" y="555.112" font-size="9.562" text-anchor="middle" fill="#3b4250">120×80</text>
+<rect x="143.000" y="501.000" width="124.000" height="84.000" fill="#e8a87c" fill-opacity="0.55"/>
+<rect x="145.000" y="503.000" width="120.000" height="80.000" fill="#e8a87c" fill-opacity="0.85"/>
+<text x="205.000" y="541.087" font-size="12.750" text-anchor="middle" fill="#1f2430">Стикер «Кофейня»</text>
+<text x="205.000" y="555.112" font-size="9.562" text-anchor="middle" fill="#3b4250">120×80</text>
+<rect x="269.000" y="501.000" width="124.000" height="84.000" fill="#e8a87c" fill-opacity="0.55"/>
+<rect x="271.000" y="503.000" width="120.000" height="80.000" fill="#e8a87c" fill-opacity="0.85"/>
+<text x="331.000" y="541.087" font-size="12.750" text-anchor="middle" fill="#1f2430">Стикер «Кофейня»</text>
+<text x="331.000" y="555.112" font-size="9.562" text-anchor="middle" fill="#3b4250">120×80</text>
+<rect x="395.000" y="501.000" width="124.000" height="84.000" fill="#e8a87c" fill-opacity="0.55"/>
+<rect x="397.000" y="503.000" width="120.000" height="80.000" fill="#e8a87c" fill-opacity="0.85"/>
+<text x="457.000" y="541.087" font-size="12.750" text-anchor="middle" fill="#1f2430">Стикер «Кофейня»</text>
+<text x="457.000" y="555.112" font-size="9.562" text-anchor="middle" fill="#3b4250">120×80</text>
+<rect x="521.000" y="501.000" width="124.000" height="84.000" fill="#e8a87c" fill-opacity="0.55"/>
+<rect x="523.000" y="503.000" width="120.000" height="80.000" fill="#e8a87c" fill-opacity="0.85"/>
+<text x="583.000" y="541.087" font-size="12.750" text-anchor="middle" fill="#1f2430">Стикер «Кофейня»</text>
+<text x="583.000" y="555.112" font-size="9.562" text-anchor="middle" fill="#3b4250">120×80</text>
+<rect x="1169.000" y="485.000" width="84.000" height="124.000" fill="#e8a87c" fill-opacity="0.55"/>
+<rect x="1171.000" y="487.000" width="80.000" height="120.000" fill="#e8a87c" fill-opacity="0.85"/>
+<text x="1211.000" y="545.725" font-size="8.500" text-anchor="middle" fill="#1f2430">Стикер «Кофейня»</text>
+<text x="1211.000" y="555.075" font-size="6.375" text-anchor="middle" fill="#3b4250">120×80 ↻90°</text>
+<rect x="1025.000" y="571.000" width="124.000" height="84.000" fill="#e8a87c" fill-opacity="0.55"/>
+<rect x="1027.000" y="573.000" width="120.000" height="80.000" fill="#e8a87c" fill-opacity="0.85"/>
+<text x="1087.000" y="611.087" font-size="12.750" text-anchor="middle" fill="#1f2430">Стикер «Кофейня»</text>
+<text x="1087.000" y="625.112" font-size="9.562" text-anchor="middle" fill="#3b4250">120×80</text>
+<rect x="647.000" y="585.000" width="124.000" height="84.000" fill="#e8a87c" fill-opacity="0.55"/>
+<rect x="649.000" y="587.000" width="120.000" height="80.000" fill="#e8a87c" fill-opacity="0.85"/>
+<text x="709.000" y="625.087" font-size="12.750" text-anchor="middle" fill="#1f2430">Стикер «Кофейня»</text>
+<text x="709.000" y="639.112" font-size="9.562" text-anchor="middle" fill="#3b4250">120×80</text>
+<rect x="773.000" y="585.000" width="124.000" height="84.000" fill="#e8a87c" fill-opacity="0.55"/>
+<rect x="775.000" y="587.000" width="120.000" height="80.000" fill="#e8a87c" fill-opacity="0.85"/>
+<text x="835.000" y="625.087" font-size="12.750" text-anchor="middle" fill="#1f2430">Стикер «Кофейня»</text>
+<text x="835.000" y="639.112" font-size="9.562" text-anchor="middle" fill="#3b4250">120×80</text>
+<rect x="899.000" y="585.000" width="124.000" height="84.000" fill="#e8a87c" fill-opacity="0.55"/>
+<rect x="901.000" y="587.000" width="120.000" height="80.000" fill="#e8a87c" fill-opacity="0.85"/>
+<text x="961.000" y="625.087" font-size="12.750" text-anchor="middle" fill="#1f2430">Стикер «Кофейня»</text>
+<text x="961.000" y="639.112" font-size="9.562" text-anchor="middle" fill="#3b4250">120×80</text>
+<rect x="17.000" y="587.000" width="94.000" height="94.000" fill="#c49bd8" fill-opacity="0.55"/>
+<rect x="19.000" y="589.000" width="90.000" height="90.000" fill="#c49bd8" fill-opacity="0.85"/>
+<text x="64.000" y="631.131" font-size="19.125" text-anchor="middle" fill="#1f2430">Круг Ø90</text>
+<text x="64.000" y="652.169" font-size="14.344" text-anchor="middle" fill="#3b4250">90×90</text>
+<rect x="113.000" y="587.000" width="94.000" height="94.000" fill="#c49bd8" fill-opacity="0.55"/>
+<rect x="115.000" y="589.000" width="90.000" height="90.000" fill="#c49bd8" fill-opacity="0.85"/>
+<text x="160.000" y="631.131" font-size="19.125" text-anchor="middle" fill="#1f2430">Круг Ø90</text>
+<text x="160.000" y="652.169" font-size="14.344" text-anchor="middle" fill="#3b4250">90×90</text>
+<rect x="209.000" y="587.000" width="94.000" height="94.000" fill="#c49bd8" fill-opacity="0.55"/>
+<rect x="211.000" y="589.000" width="90.000" height="90.000" fill="#c49bd8" fill-opacity="0.85"/>
+<text x="256.000" y="631.131" font-size="19.125" text-anchor="middle" fill="#1f2430">Круг Ø90</text>
+<text x="256.000" y="652.169" font-size="14.344" text-anchor="middle" fill="#3b4250">90×90</text>
+<rect x="305.000" y="587.000" width="94.000" height="94.000" fill="#c49bd8" fill-opacity="0.55"/>
+<rect x="307.000" y="589.000" width="90.000" height="90.000" fill="#c49bd8" fill-opacity="0.85"/>
+<text x="352.000" y="631.131" font-size="19.125" text-anchor="middle" fill="#1f2430">Круг Ø90</text>
+<text x="352.000" y="652.169" font-size="14.344" text-anchor="middle" fill="#3b4250">90×90</text>
+<rect x="401.000" y="587.000" width="94.000" height="94.000" fill="#c49bd8" fill-opacity="0.55"/>
+<rect x="403.000" y="589.000" width="90.000" height="90.000" fill="#c49bd8" fill-opacity="0.85"/>
+<text x="448.000" y="631.131" font-size="19.125" text-anchor="middle" fill="#1f2430">Круг Ø90</text>
+<text x="448.000" y="652.169" font-size="14.344" text-anchor="middle" fill="#3b4250">90×90</text>
+<rect x="497.000" y="587.000" width="94.000" height="94.000" fill="#c49bd8" fill-opacity="0.55"/>
+<rect x="499.000" y="589.000" width="90.000" height="90.000" fill="#c49bd8" fill-opacity="0.85"/>
+<text x="544.000" y="631.131" font-size="19.125" text-anchor="middle" fill="#1f2430">Круг Ø90</text>
+<text x="544.000" y="652.169" font-size="14.344" text-anchor="middle" fill="#3b4250">90×90</text>
+<rect x="1151.000" y="611.000" width="94.000" height="94.000" fill="#c49bd8" fill-opacity="0.55"/>
+<rect x="1153.000" y="613.000" width="90.000" height="90.000" fill="#c49bd8" fill-opacity="0.85"/>
+<text x="1198.000" y="655.131" font-size="19.125" text-anchor="middle" fill="#1f2430">Круг Ø90</text>
+<text x="1198.000" y="676.169" font-size="14.344" text-anchor="middle" fill="#3b4250">90×90</text>
+<rect x="1025.000" y="657.000" width="94.000" height="94.000" fill="#c49bd8" fill-opacity="0.55"/>
+<rect x="1027.000" y="659.000" width="90.000" height="90.000" fill="#c49bd8" fill-opacity="0.85"/>
+<text x="1072.000" y="701.131" font-size="19.125" text-anchor="middle" fill="#1f2430">Круг Ø90</text>
+<text x="1072.000" y="722.169" font-size="14.344" text-anchor="middle" fill="#3b4250">90×90</text>
+<rect x="593.000" y="671.000" width="94.000" height="94.000" fill="#c49bd8" fill-opacity="0.55"/>
+<rect x="595.000" y="673.000" width="90.000" height="90.000" fill="#c49bd8" fill-opacity="0.85"/>
+<text x="640.000" y="715.131" font-size="19.125" text-anchor="middle" fill="#1f2430">Круг Ø90</text>
+<text x="640.000" y="736.169" font-size="14.344" text-anchor="middle" fill="#3b4250">90×90</text>
+<rect x="689.000" y="671.000" width="94.000" height="94.000" fill="#c49bd8" fill-opacity="0.55"/>
+<rect x="691.000" y="673.000" width="90.000" height="90.000" fill="#c49bd8" fill-opacity="0.85"/>
+<text x="736.000" y="715.131" font-size="19.125" text-anchor="middle" fill="#1f2430">Круг Ø90</text>
+<text x="736.000" y="736.169" font-size="14.344" text-anchor="middle" fill="#3b4250">90×90</text>
+<rect x="785.000" y="671.000" width="94.000" height="94.000" fill="#c49bd8" fill-opacity="0.55"/>
+<rect x="787.000" y="673.000" width="90.000" height="90.000" fill="#c49bd8" fill-opacity="0.85"/>
+<text x="832.000" y="715.131" font-size="19.125" text-anchor="middle" fill="#1f2430">Круг Ø90</text>
+<text x="832.000" y="736.169" font-size="14.344" text-anchor="middle" fill="#3b4250">90×90</text>
+<rect x="881.000" y="671.000" width="94.000" height="94.000" fill="#c49bd8" fill-opacity="0.55"/>
+<rect x="883.000" y="673.000" width="90.000" height="90.000" fill="#c49bd8" fill-opacity="0.85"/>
+<text x="928.000" y="715.131" font-size="19.125" text-anchor="middle" fill="#1f2430">Круг Ø90</text>
+<text x="928.000" y="736.169" font-size="14.344" text-anchor="middle" fill="#3b4250">90×90</text>
+<rect x="17.000" y="683.000" width="94.000" height="94.000" fill="#c49bd8" fill-opacity="0.55"/>
+<rect x="19.000" y="685.000" width="90.000" height="90.000" fill="#c49bd8" fill-opacity="0.85"/>
+<text x="64.000" y="727.131" font-size="19.125" text-anchor="middle" fill="#1f2430">Круг Ø90</text>
+<text x="64.000" y="748.169" font-size="14.344" text-anchor="middle" fill="#3b4250">90×90</text>
+<rect x="113.000" y="683.000" width="94.000" height="94.000" fill="#c49bd8" fill-opacity="0.55"/>
+<rect x="115.000" y="685.000" width="90.000" height="90.000" fill="#c49bd8" fill-opacity="0.85"/>
+<text x="160.000" y="727.131" font-size="19.125" text-anchor="middle" fill="#1f2430">Круг Ø90</text>
+<text x="160.000" y="748.169" font-size="14.344" text-anchor="middle" fill="#3b4250">90×90</text>
+<rect x="209.000" y="683.000" width="94.000" height="94.000" fill="#c49bd8" fill-opacity="0.55"/>
+<rect x="211.000" y="685.000" width="90.000" height="90.000" fill="#c49bd8" fill-opacity="0.85"/>
+<text x="256.000" y="727.131" font-size="19.125" text-anchor="middle" fill="#1f2430">Круг Ø90</text>
+<text x="256.000" y="748.169" font-size="14.344" text-anchor="middle" fill="#3b4250">90×90</text>
+<rect x="305.000" y="683.000" width="94.000" height="94.000" fill="#c49bd8" fill-opacity="0.55"/>
+<rect x="307.000" y="685.000" width="90.000" height="90.000" fill="#c49bd8" fill-opacity="0.85"/>
+<text x="352.000" y="727.131" font-size="19.125" text-anchor="middle" fill="#1f2430">Круг Ø90</text>
+<text x="352.000" y="748.169" font-size="14.344" text-anchor="middle" fill="#3b4250">90×90</text>
+<rect x="401.000" y="683.000" width="94.000" height="94.000" fill="#c49bd8" fill-opacity="0.55"/>
+<rect x="403.000" y="685.000" width="90.000" height="90.000" fill="#c49bd8" fill-opacity="0.85"/>
+<text x="448.000" y="727.131" font-size="19.125" text-anchor="middle" fill="#1f2430">Круг Ø90</text>
+<text x="448.000" y="748.169" font-size="14.344" text-anchor="middle" fill="#3b4250">90×90</text>
+<rect x="497.000" y="683.000" width="94.000" height="94.000" fill="#c49bd8" fill-opacity="0.55"/>
+<rect x="499.000" y="685.000" width="90.000" height="90.000" fill="#c49bd8" fill-opacity="0.85"/>
+<text x="544.000" y="727.131" font-size="19.125" text-anchor="middle" fill="#1f2430">Круг Ø90</text>
+<text x="544.000" y="748.169" font-size="14.344" text-anchor="middle" fill="#3b4250">90×90</text>
+<rect x="1121.000" y="707.000" width="94.000" height="94.000" fill="#c49bd8" fill-opacity="0.55"/>
+<rect x="1123.000" y="709.000" width="90.000" height="90.000" fill="#c49bd8" fill-opacity="0.85"/>
+<text x="1168.000" y="751.131" font-size="19.125" text-anchor="middle" fill="#1f2430">Круг Ø90</text>
+<text x="1168.000" y="772.169" font-size="14.344" text-anchor="middle" fill="#3b4250">90×90</text>
+<rect x="977.000" y="753.000" width="94.000" height="94.000" fill="#c49bd8" fill-opacity="0.55"/>
+<rect x="979.000" y="755.000" width="90.000" height="90.000" fill="#c49bd8" fill-opacity="0.85"/>
+<text x="1024.000" y="797.131" font-size="19.125" text-anchor="middle" fill="#1f2430">Круг Ø90</text>
+<text x="1024.000" y="818.169" font-size="14.344" text-anchor="middle" fill="#3b4250">90×90</text>
+<rect x="593.000" y="767.000" width="94.000" height="94.000" fill="#c49bd8" fill-opacity="0.55"/>
+<rect x="595.000" y="769.000" width="90.000" height="90.000" fill="#c49bd8" fill-opacity="0.85"/>
+<text x="640.000" y="811.131" font-size="19.125" text-anchor="middle" fill="#1f2430">Круг Ø90</text>
+<text x="640.000" y="832.169" font-size="14.344" text-anchor="middle" fill="#3b4250">90×90</text>
+<rect x="689.000" y="767.000" width="94.000" height="94.000" fill="#c49bd8" fill-opacity="0.55"/>
+<rect x="691.000" y="769.000" width="90.000" height="90.000" fill="#c49bd8" fill-opacity="0.85"/>
+<text x="736.000" y="811.131" font-size="19.125" text-anchor="middle" fill="#1f2430">Круг Ø90</text>
+<text x="736.000" y="832.169" font-size="14.344" text-anchor="middle" fill="#3b4250">90×90</text>
+<rect x="785.000" y="767.000" width="94.000" height="94.000" fill="#c49bd8" fill-opacity="0.55"/>
+<rect x="787.000" y="769.000" width="90.000" height="90.000" fill="#c49bd8" fill-opacity="0.85"/>
+<text x="832.000" y="811.131" font-size="19.125" text-anchor="middle" fill="#1f2430">Круг Ø90</text>
+<text x="832.000" y="832.169" font-size="14.344" text-anchor="middle" fill="#3b4250">90×90</text>
+<rect x="881.000" y="767.000" width="94.000" height="94.000" fill="#c49bd8" fill-opacity="0.55"/>
+<rect x="883.000" y="769.000" width="90.000" height="90.000" fill="#c49bd8" fill-opacity="0.85"/>
+<text x="928.000" y="811.131" font-size="19.125" text-anchor="middle" fill="#1f2430">Круг Ø90</text>
+<text x="928.000" y="832.169" font-size="14.344" text-anchor="middle" fill="#3b4250">90×90</text>
+<rect x="17.000" y="779.000" width="94.000" height="94.000" fill="#c49bd8" fill-opacity="0.55"/>
+<rect x="19.000" y="781.000" width="90.000" height="90.000" fill="#c49bd8" fill-opacity="0.85"/>
+<text x="64.000" y="823.131" font-size="19.125" text-anchor="middle" fill="#1f2430">Круг Ø90</text>
+<text x="64.000" y="844.169" font-size="14.344" text-anchor="middle" fill="#3b4250">90×90</text>
+<rect x="113.000" y="779.000" width="94.000" height="94.000" fill="#c49bd8" fill-opacity="0.55"/>
+<rect x="115.000" y="781.000" width="90.000" height="90.000" fill="#c49bd8" fill-opacity="0.85"/>
+<text x="160.000" y="823.131" font-size="19.125" text-anchor="middle" fill="#1f2430">Круг Ø90</text>
+<text x="160.000" y="844.169" font-size="14.344" text-anchor="middle" fill="#3b4250">90×90</text>
+<rect x="209.000" y="779.000" width="94.000" height="94.000" fill="#c49bd8" fill-opacity="0.55"/>
+<rect x="211.000" y="781.000" width="90.000" height="90.000" fill="#c49bd8" fill-opacity="0.85"/>
+<text x="256.000" y="823.131" font-size="19.125" text-anchor="middle" fill="#1f2430">Круг Ø90</text>
+<text x="256.000" y="844.169" font-size="14.344" text-anchor="middle" fill="#3b4250">90×90</text>
+<rect x="305.000" y="779.000" width="94.000" height="94.000" fill="#c49bd8" fill-opacity="0.55"/>
+<rect x="307.000" y="781.000" width="90.000" height="90.000" fill="#c49bd8" fill-opacity="0.85"/>
+<text x="352.000" y="823.131" font-size="19.125" text-anchor="middle" fill="#1f2430">Круг Ø90</text>
+<text x="352.000" y="844.169" font-size="14.344" text-anchor="middle" fill="#3b4250">90×90</text>
+<rect x="401.000" y="779.000" width="94.000" height="94.000" fill="#c49bd8" fill-opacity="0.55"/>
+<rect x="403.000" y="781.000" width="90.000" height="90.000" fill="#c49bd8" fill-opacity="0.85"/>
+<text x="448.000" y="823.131" font-size="19.125" text-anchor="middle" fill="#1f2430">Круг Ø90</text>
+<text x="448.000" y="844.169" font-size="14.344" text-anchor="middle" fill="#3b4250">90×90</text>
+<rect x="497.000" y="779.000" width="94.000" height="94.000" fill="#c49bd8" fill-opacity="0.55"/>
+<rect x="499.000" y="781.000" width="90.000" height="90.000" fill="#c49bd8" fill-opacity="0.85"/>
+<text x="544.000" y="823.131" font-size="19.125" text-anchor="middle" fill="#1f2430">Круг Ø90</text>
+<text x="544.000" y="844.169" font-size="14.344" text-anchor="middle" fill="#3b4250">90×90</text>
+<rect x="1073.000" y="803.000" width="64.000" height="64.000" fill="#e6cf6e" fill-opacity="0.55"/>
+<rect x="1075.000" y="805.000" width="60.000" height="60.000" fill="#e6cf6e" fill-opacity="0.85"/>
+<text x="1105.000" y="833.609" font-size="9.273" text-anchor="middle" fill="#1f2430">Наклейка QR</text>
+<text x="1105.000" y="843.809" font-size="6.955" text-anchor="middle" fill="#3b4250">60×60</text>
+<rect x="1139.000" y="803.000" width="64.000" height="64.000" fill="#e6cf6e" fill-opacity="0.55"/>
+<rect x="1141.000" y="805.000" width="60.000" height="60.000" fill="#e6cf6e" fill-opacity="0.85"/>
+<text x="1171.000" y="833.609" font-size="9.273" text-anchor="middle" fill="#1f2430">Наклейка QR</text>
+<text x="1171.000" y="843.809" font-size="6.955" text-anchor="middle" fill="#3b4250">60×60</text>
+<rect x="977.000" y="849.000" width="64.000" height="64.000" fill="#e6cf6e" fill-opacity="0.55"/>
+<rect x="979.000" y="851.000" width="60.000" height="60.000" fill="#e6cf6e" fill-opacity="0.85"/>
+<text x="1009.000" y="879.609" font-size="9.273" text-anchor="middle" fill="#1f2430">Наклейка QR</text>
+<text x="1009.000" y="889.809" font-size="6.955" text-anchor="middle" fill="#3b4250">60×60</text>
+<rect x="593.000" y="863.000" width="64.000" height="64.000" fill="#e6cf6e" fill-opacity="0.55"/>
+<rect x="595.000" y="865.000" width="60.000" height="60.000" fill="#e6cf6e" fill-opacity="0.85"/>
+<text x="625.000" y="893.609" font-size="9.273" text-anchor="middle" fill="#1f2430">Наклейка QR</text>
+<text x="625.000" y="903.809" font-size="6.955" text-anchor="middle" fill="#3b4250">60×60</text>
+<rect x="659.000" y="863.000" width="64.000" height="64.000" fill="#e6cf6e" fill-opacity="0.55"/>
+<rect x="661.000" y="865.000" width="60.000" height="60.000" fill="#e6cf6e" fill-opacity="0.85"/>
+<text x="691.000" y="893.609" font-size="9.273" text-anchor="middle" fill="#1f2430">Наклейка QR</text>
+<text x="691.000" y="903.809" font-size="6.955" text-anchor="middle" fill="#3b4250">60×60</text>
+<rect x="725.000" y="863.000" width="64.000" height="64.000" fill="#e6cf6e" fill-opacity="0.55"/>
+<rect x="727.000" y="865.000" width="60.000" height="60.000" fill="#e6cf6e" fill-opacity="0.85"/>
+<text x="757.000" y="893.609" font-size="9.273" text-anchor="middle" fill="#1f2430">Наклейка QR</text>
+<text x="757.000" y="903.809" font-size="6.955" text-anchor="middle" fill="#3b4250">60×60</text>
+<rect x="791.000" y="863.000" width="64.000" height="64.000" fill="#e6cf6e" fill-opacity="0.55"/>
+<rect x="793.000" y="865.000" width="60.000" height="60.000" fill="#e6cf6e" fill-opacity="0.85"/>
+<text x="823.000" y="893.609" font-size="9.273" text-anchor="middle" fill="#1f2430">Наклейка QR</text>
+<text x="823.000" y="903.809" font-size="6.955" text-anchor="middle" fill="#3b4250">60×60</text>
+<rect x="857.000" y="863.000" width="64.000" height="64.000" fill="#e6cf6e" fill-opacity="0.55"/>
+<rect x="859.000" y="865.000" width="60.000" height="60.000" fill="#e6cf6e" fill-opacity="0.85"/>
+<text x="889.000" y="893.609" font-size="9.273" text-anchor="middle" fill="#1f2430">Наклейка QR</text>
+<text x="889.000" y="903.809" font-size="6.955" text-anchor="middle" fill="#3b4250">60×60</text>
+<rect x="1043.000" y="869.000" width="64.000" height="64.000" fill="#e6cf6e" fill-opacity="0.55"/>
+<rect x="1045.000" y="871.000" width="60.000" height="60.000" fill="#e6cf6e" fill-opacity="0.85"/>
+<text x="1075.000" y="899.609" font-size="9.273" text-anchor="middle" fill="#1f2430">Наклейка QR</text>
+<text x="1075.000" y="909.809" font-size="6.955" text-anchor="middle" fill="#3b4250">60×60</text>
+<rect x="1109.000" y="869.000" width="64.000" height="64.000" fill="#e6cf6e" fill-opacity="0.55"/>
+<rect x="1111.000" y="871.000" width="60.000" height="60.000" fill="#e6cf6e" fill-opacity="0.85"/>
+<text x="1141.000" y="899.609" font-size="9.273" text-anchor="middle" fill="#1f2430">Наклейка QR</text>
+<text x="1141.000" y="909.809" font-size="6.955" text-anchor="middle" fill="#3b4250">60×60</text>
+<rect x="1175.000" y="869.000" width="64.000" height="64.000" fill="#e6cf6e" fill-opacity="0.55"/>
+<rect x="1177.000" y="871.000" width="60.000" height="60.000" fill="#e6cf6e" fill-opacity="0.85"/>
+<text x="1207.000" y="899.609" font-size="9.273" text-anchor="middle" fill="#1f2430">Наклейка QR</text>
+<text x="1207.000" y="909.809" font-size="6.955" text-anchor="middle" fill="#3b4250">60×60</text>
+<rect x="17.000" y="875.000" width="64.000" height="64.000" fill="#e6cf6e" fill-opacity="0.55"/>
+<rect x="19.000" y="877.000" width="60.000" height="60.000" fill="#e6cf6e" fill-opacity="0.85"/>
+<text x="49.000" y="905.609" font-size="9.273" text-anchor="middle" fill="#1f2430">Наклейка QR</text>
+<text x="49.000" y="915.809" font-size="6.955" text-anchor="middle" fill="#3b4250">60×60</text>
+<rect x="83.000" y="875.000" width="64.000" height="64.000" fill="#e6cf6e" fill-opacity="0.55"/>
+<rect x="85.000" y="877.000" width="60.000" height="60.000" fill="#e6cf6e" fill-opacity="0.85"/>
+<text x="115.000" y="905.609" font-size="9.273" text-anchor="middle" fill="#1f2430">Наклейка QR</text>
+<text x="115.000" y="915.809" font-size="6.955" text-anchor="middle" fill="#3b4250">60×60</text>
+<rect x="149.000" y="875.000" width="64.000" height="64.000" fill="#e6cf6e" fill-opacity="0.55"/>
+<rect x="151.000" y="877.000" width="60.000" height="60.000" fill="#e6cf6e" fill-opacity="0.85"/>
+<text x="181.000" y="905.609" font-size="9.273" text-anchor="middle" fill="#1f2430">Наклейка QR</text>
+<text x="181.000" y="915.809" font-size="6.955" text-anchor="middle" fill="#3b4250">60×60</text>
+<rect x="215.000" y="875.000" width="64.000" height="64.000" fill="#e6cf6e" fill-opacity="0.55"/>
+<rect x="217.000" y="877.000" width="60.000" height="60.000" fill="#e6cf6e" fill-opacity="0.85"/>
+<text x="247.000" y="905.609" font-size="9.273" text-anchor="middle" fill="#1f2430">Наклейка QR</text>
+<text x="247.000" y="915.809" font-size="6.955" text-anchor="middle" fill="#3b4250">60×60</text>
+<rect x="281.000" y="875.000" width="64.000" height="64.000" fill="#e6cf6e" fill-opacity="0.55"/>
+<rect x="283.000" y="877.000" width="60.000" height="60.000" fill="#e6cf6e" fill-opacity="0.85"/>
+<text x="313.000" y="905.609" font-size="9.273" text-anchor="middle" fill="#1f2430">Наклейка QR</text>
+<text x="313.000" y="915.809" font-size="6.955" text-anchor="middle" fill="#3b4250">60×60</text>
+<rect x="347.000" y="875.000" width="64.000" height="64.000" fill="#e6cf6e" fill-opacity="0.55"/>
+<rect x="349.000" y="877.000" width="60.000" height="60.000" fill="#e6cf6e" fill-opacity="0.85"/>
+<text x="379.000" y="905.609" font-size="9.273" text-anchor="middle" fill="#1f2430">Наклейка QR</text>
+<text x="379.000" y="915.809" font-size="6.955" text-anchor="middle" fill="#3b4250">60×60</text>
+<rect x="413.000" y="875.000" width="64.000" height="64.000" fill="#e6cf6e" fill-opacity="0.55"/>
+<rect x="415.000" y="877.000" width="60.000" height="60.000" fill="#e6cf6e" fill-opacity="0.85"/>
+<text x="445.000" y="905.609" font-size="9.273" text-anchor="middle" fill="#1f2430">Наклейка QR</text>
+<text x="445.000" y="915.809" font-size="6.955" text-anchor="middle" fill="#3b4250">60×60</text>
+<rect x="479.000" y="875.000" width="64.000" height="64.000" fill="#e6cf6e" fill-opacity="0.55"/>
+<rect x="481.000" y="877.000" width="60.000" height="60.000" fill="#e6cf6e" fill-opacity="0.85"/>
+<text x="511.000" y="905.609" font-size="9.273" text-anchor="middle" fill="#1f2430">Наклейка QR</text>
+<text x="511.000" y="915.809" font-size="6.955" text-anchor="middle" fill="#3b4250">60×60</text>
+<rect x="923.000" y="915.000" width="64.000" height="64.000" fill="#e6cf6e" fill-opacity="0.55"/>
+<rect x="925.000" y="917.000" width="60.000" height="60.000" fill="#e6cf6e" fill-opacity="0.85"/>
+<text x="955.000" y="945.609" font-size="9.273" text-anchor="middle" fill="#1f2430">Наклейка QR</text>
+<text x="955.000" y="955.809" font-size="6.955" text-anchor="middle" fill="#3b4250">60×60</text>
+<rect x="545.000" y="929.000" width="64.000" height="64.000" fill="#e6cf6e" fill-opacity="0.55"/>
+<rect x="547.000" y="931.000" width="60.000" height="60.000" fill="#e6cf6e" fill-opacity="0.85"/>
+<text x="577.000" y="959.609" font-size="9.273" text-anchor="middle" fill="#1f2430">Наклейка QR</text>
+<text x="577.000" y="969.809" font-size="6.955" text-anchor="middle" fill="#3b4250">60×60</text>
+<rect x="611.000" y="929.000" width="64.000" height="64.000" fill="#e6cf6e" fill-opacity="0.55"/>
+<rect x="613.000" y="931.000" width="60.000" height="60.000" fill="#e6cf6e" fill-opacity="0.85"/>
+<text x="643.000" y="959.609" font-size="9.273" text-anchor="middle" fill="#1f2430">Наклейка QR</text>
+<text x="643.000" y="969.809" font-size="6.955" text-anchor="middle" fill="#3b4250">60×60</text>
+<rect x="677.000" y="929.000" width="64.000" height="64.000" fill="#e6cf6e" fill-opacity="0.55"/>
+<rect x="679.000" y="931.000" width="60.000" height="60.000" fill="#e6cf6e" fill-opacity="0.85"/>
+<text x="709.000" y="959.609" font-size="9.273" text-anchor="middle" fill="#1f2430">Наклейка QR</text>
+<text x="709.000" y="969.809" font-size="6.955" text-anchor="middle" fill="#3b4250">60×60</text>
+<rect x="743.000" y="929.000" width="64.000" height="64.000" fill="#e6cf6e" fill-opacity="0.55"/>
+<rect x="745.000" y="931.000" width="60.000" height="60.000" fill="#e6cf6e" fill-opacity="0.85"/>
+<text x="775.000" y="959.609" font-size="9.273" text-anchor="middle" fill="#1f2430">Наклейка QR</text>
+<text x="775.000" y="969.809" font-size="6.955" text-anchor="middle" fill="#3b4250">60×60</text>
+<rect x="809.000" y="929.000" width="64.000" height="64.000" fill="#e6cf6e" fill-opacity="0.55"/>
+<rect x="811.000" y="931.000" width="60.000" height="60.000" fill="#e6cf6e" fill-opacity="0.85"/>
+<text x="841.000" y="959.609" font-size="9.273" text-anchor="middle" fill="#1f2430">Наклейка QR</text>
+<text x="841.000" y="969.809" font-size="6.955" text-anchor="middle" fill="#3b4250">60×60</text>
+<rect x="989.000" y="935.000" width="64.000" height="64.000" fill="#e6cf6e" fill-opacity="0.55"/>
+<rect x="991.000" y="937.000" width="60.000" height="60.000" fill="#e6cf6e" fill-opacity="0.85"/>
+<text x="1021.000" y="965.609" font-size="9.273" text-anchor="middle" fill="#1f2430">Наклейка QR</text>
+<text x="1021.000" y="975.809" font-size="6.955" text-anchor="middle" fill="#3b4250">60×60</text>
+<rect x="1055.000" y="935.000" width="64.000" height="64.000" fill="#e6cf6e" fill-opacity="0.55"/>
+<rect x="1057.000" y="937.000" width="60.000" height="60.000" fill="#e6cf6e" fill-opacity="0.85"/>
+<text x="1087.000" y="965.609" font-size="9.273" text-anchor="middle" fill="#1f2430">Наклейка QR</text>
+<text x="1087.000" y="975.809" font-size="6.955" text-anchor="middle" fill="#3b4250">60×60</text>
+<rect x="1121.000" y="935.000" width="64.000" height="64.000" fill="#e6cf6e" fill-opacity="0.55"/>
+<rect x="1123.000" y="937.000" width="60.000" height="60.000" fill="#e6cf6e" fill-opacity="0.85"/>
+<text x="1153.000" y="965.609" font-size="9.273" text-anchor="middle" fill="#1f2430">Наклейка QR</text>
+<text x="1153.000" y="975.809" font-size="6.955" text-anchor="middle" fill="#3b4250">60×60</text>
+<rect x="1187.000" y="935.000" width="64.000" height="64.000" fill="#e6cf6e" fill-opacity="0.55"/>
+<rect x="1189.000" y="937.000" width="60.000" height="60.000" fill="#e6cf6e" fill-opacity="0.85"/>
+<text x="1219.000" y="965.609" font-size="9.273" text-anchor="middle" fill="#1f2430">Наклейка QR</text>
+<text x="1219.000" y="975.809" font-size="6.955" text-anchor="middle" fill="#3b4250">60×60</text>
+<rect x="17.000" y="941.000" width="64.000" height="64.000" fill="#e6cf6e" fill-opacity="0.55"/>
+<rect x="19.000" y="943.000" width="60.000" height="60.000" fill="#e6cf6e" fill-opacity="0.85"/>
+<text x="49.000" y="971.609" font-size="9.273" text-anchor="middle" fill="#1f2430">Наклейка QR</text>
+<text x="49.000" y="981.809" font-size="6.955" text-anchor="middle" fill="#3b4250">60×60</text>
+<rect x="83.000" y="941.000" width="64.000" height="64.000" fill="#e6cf6e" fill-opacity="0.55"/>
+<rect x="85.000" y="943.000" width="60.000" height="60.000" fill="#e6cf6e" fill-opacity="0.85"/>
+<text x="115.000" y="971.609" font-size="9.273" text-anchor="middle" fill="#1f2430">Наклейка QR</text>
+<text x="115.000" y="981.809" font-size="6.955" text-anchor="middle" fill="#3b4250">60×60</text>
+<rect x="149.000" y="941.000" width="64.000" height="64.000" fill="#e6cf6e" fill-opacity="0.55"/>
+<rect x="151.000" y="943.000" width="60.000" height="60.000" fill="#e6cf6e" fill-opacity="0.85"/>
+<text x="181.000" y="971.609" font-size="9.273" text-anchor="middle" fill="#1f2430">Наклейка QR</text>
+<text x="181.000" y="981.809" font-size="6.955" text-anchor="middle" fill="#3b4250">60×60</text>
+<rect x="215.000" y="941.000" width="64.000" height="64.000" fill="#e6cf6e" fill-opacity="0.55"/>
+<rect x="217.000" y="943.000" width="60.000" height="60.000" fill="#e6cf6e" fill-opacity="0.85"/>
+<text x="247.000" y="971.609" font-size="9.273" text-anchor="middle" fill="#1f2430">Наклейка QR</text>
+<text x="247.000" y="981.809" font-size="6.955" text-anchor="middle" fill="#3b4250">60×60</text>
+<rect x="281.000" y="941.000" width="64.000" height="64.000" fill="#e6cf6e" fill-opacity="0.55"/>
+<rect x="283.000" y="943.000" width="60.000" height="60.000" fill="#e6cf6e" fill-opacity="0.85"/>
+<text x="313.000" y="971.609" font-size="9.273" text-anchor="middle" fill="#1f2430">Наклейка QR</text>
+<text x="313.000" y="981.809" font-size="6.955" text-anchor="middle" fill="#3b4250">60×60</text>
+<rect x="347.000" y="941.000" width="64.000" height="64.000" fill="#e6cf6e" fill-opacity="0.55"/>
+<rect x="349.000" y="943.000" width="60.000" height="60.000" fill="#e6cf6e" fill-opacity="0.85"/>
+<text x="379.000" y="971.609" font-size="9.273" text-anchor="middle" fill="#1f2430">Наклейка QR</text>
+<text x="379.000" y="981.809" font-size="6.955" text-anchor="middle" fill="#3b4250">60×60</text>
+<rect x="413.000" y="941.000" width="64.000" height="64.000" fill="#e6cf6e" fill-opacity="0.55"/>
+<rect x="415.000" y="943.000" width="60.000" height="60.000" fill="#e6cf6e" fill-opacity="0.85"/>
+<text x="445.000" y="971.609" font-size="9.273" text-anchor="middle" fill="#1f2430">Наклейка QR</text>
+<text x="445.000" y="981.809" font-size="6.955" text-anchor="middle" fill="#3b4250">60×60</text>
+<rect x="479.000" y="941.000" width="64.000" height="64.000" fill="#e6cf6e" fill-opacity="0.55"/>
+<rect x="481.000" y="943.000" width="60.000" height="60.000" fill="#e6cf6e" fill-opacity="0.85"/>
+<text x="511.000" y="971.609" font-size="9.273" text-anchor="middle" fill="#1f2430">Наклейка QR</text>
+<text x="511.000" y="981.809" font-size="6.955" text-anchor="middle" fill="#3b4250">60×60</text>
+<rect x="875.000" y="981.000" width="64.000" height="64.000" fill="#e6cf6e" fill-opacity="0.55"/>
+<rect x="877.000" y="983.000" width="60.000" height="60.000" fill="#e6cf6e" fill-opacity="0.85"/>
+<text x="907.000" y="1011.609" font-size="9.273" text-anchor="middle" fill="#1f2430">Наклейка QR</text>
+<text x="907.000" y="1021.809" font-size="6.955" text-anchor="middle" fill="#3b4250">60×60</text>
+<rect x="545.000" y="995.000" width="64.000" height="64.000" fill="#e6cf6e" fill-opacity="0.55"/>
+<rect x="547.000" y="997.000" width="60.000" height="60.000" fill="#e6cf6e" fill-opacity="0.85"/>
+<text x="577.000" y="1025.609" font-size="9.273" text-anchor="middle" fill="#1f2430">Наклейка QR</text>
+<text x="577.000" y="1035.809" font-size="6.955" text-anchor="middle" fill="#3b4250">60×60</text>
+<rect x="611.000" y="995.000" width="64.000" height="64.000" fill="#e6cf6e" fill-opacity="0.55"/>
+<rect x="613.000" y="997.000" width="60.000" height="60.000" fill="#e6cf6e" fill-opacity="0.85"/>
+<text x="643.000" y="1025.609" font-size="9.273" text-anchor="middle" fill="#1f2430">Наклейка QR</text>
+<text x="643.000" y="1035.809" font-size="6.955" text-anchor="middle" fill="#3b4250">60×60</text>
+</g>
+<g id="cut" fill="none" stroke="rgb(255,0,255)" stroke-width="1.155">
+<rect x="19.000" y="19.000" width="420.000" height="260.000"/>
+<rect x="445.000" y="19.000" width="420.000" height="260.000"/>
+<rect x="871.000" y="19.000" width="210.000" height="60.000"/>
+<rect x="871.000" y="85.000" width="210.000" height="60.000"/>
+<rect x="871.000" y="151.000" width="210.000" height="60.000"/>
+<rect x="1087.000" y="19.000" width="60.000" height="210.000"/>
+<rect x="1153.000" y="19.000" width="60.000" height="210.000"/>
+<rect x="871.000" y="217.000" width="210.000" height="60.000"/>
+<rect x="871.000" y="283.000" width="210.000" height="60.000"/>
+<rect x="19.000" y="285.000" width="210.000" height="60.000"/>
+<rect x="235.000" y="285.000" width="210.000" height="60.000"/>
+<rect x="451.000" y="285.000" width="210.000" height="60.000"/>
+<rect x="667.000" y="349.000" width="210.000" height="60.000"/>
+<rect x="883.000" y="349.000" width="210.000" height="60.000"/>
+<rect x="19.000" y="351.000" width="210.000" height="60.000"/>
+<rect x="235.000" y="351.000" width="210.000" height="60.000"/>
+<rect x="451.000" y="351.000" width="210.000" height="60.000"/>
+<rect x="1099.000" y="235.000" width="60.000" height="210.000"/>
+<rect x="1165.000" y="235.000" width="80.000" height="120.000"/>
+<rect x="1165.000" y="361.000" width="80.000" height="120.000"/>
+<rect x="667.000" y="415.000" width="120.000" height="80.000"/>
+<rect x="793.000" y="415.000" width="120.000" height="80.000"/>
+<rect x="919.000" y="415.000" width="120.000" height="80.000"/>
+<rect x="19.000" y="417.000" width="120.000" height="80.000"/>
+<rect x="145.000" y="417.000" width="120.000" height="80.000"/>
+<rect x="271.000" y="417.000" width="120.000" height="80.000"/>
+<rect x="397.000" y="417.000" width="120.000" height="80.000"/>
+<rect x="523.000" y="417.000" width="120.000" height="80.000"/>
+<rect x="1045.000" y="487.000" width="120.000" height="80.000"/>
+<rect x="649.000" y="501.000" width="120.000" height="80.000"/>
+<rect x="775.000" y="501.000" width="120.000" height="80.000"/>
+<rect x="901.000" y="501.000" width="120.000" height="80.000"/>
+<rect x="19.000" y="503.000" width="120.000" height="80.000"/>
+<rect x="145.000" y="503.000" width="120.000" height="80.000"/>
+<rect x="271.000" y="503.000" width="120.000" height="80.000"/>
+<rect x="397.000" y="503.000" width="120.000" height="80.000"/>
+<rect x="523.000" y="503.000" width="120.000" height="80.000"/>
+<rect x="1171.000" y="487.000" width="80.000" height="120.000"/>
+<rect x="1027.000" y="573.000" width="120.000" height="80.000"/>
+<rect x="649.000" y="587.000" width="120.000" height="80.000"/>
+<rect x="775.000" y="587.000" width="120.000" height="80.000"/>
+<rect x="901.000" y="587.000" width="120.000" height="80.000"/>
+<rect x="19.000" y="589.000" width="90.000" height="90.000"/>
+<rect x="115.000" y="589.000" width="90.000" height="90.000"/>
+<rect x="211.000" y="589.000" width="90.000" height="90.000"/>
+<rect x="307.000" y="589.000" width="90.000" height="90.000"/>
+<rect x="403.000" y="589.000" width="90.000" height="90.000"/>
+<rect x="499.000" y="589.000" width="90.000" height="90.000"/>
+<rect x="1153.000" y="613.000" width="90.000" height="90.000"/>
+<rect x="1027.000" y="659.000" width="90.000" height="90.000"/>
+<rect x="595.000" y="673.000" width="90.000" height="90.000"/>
+<rect x="691.000" y="673.000" width="90.000" height="90.000"/>
+<rect x="787.000" y="673.000" width="90.000" height="90.000"/>
+<rect x="883.000" y="673.000" width="90.000" height="90.000"/>
+<rect x="19.000" y="685.000" width="90.000" height="90.000"/>
+<rect x="115.000" y="685.000" width="90.000" height="90.000"/>
+<rect x="211.000" y="685.000" width="90.000" height="90.000"/>
+<rect x="307.000" y="685.000" width="90.000" height="90.000"/>
+<rect x="403.000" y="685.000" width="90.000" height="90.000"/>
+<rect x="499.000" y="685.000" width="90.000" height="90.000"/>
+<rect x="1123.000" y="709.000" width="90.000" height="90.000"/>
+<rect x="979.000" y="755.000" width="90.000" height="90.000"/>
+<rect x="595.000" y="769.000" width="90.000" height="90.000"/>
+<rect x="691.000" y="769.000" width="90.000" height="90.000"/>
+<rect x="787.000" y="769.000" width="90.000" height="90.000"/>
+<rect x="883.000" y="769.000" width="90.000" height="90.000"/>
+<rect x="19.000" y="781.000" width="90.000" height="90.000"/>
+<rect x="115.000" y="781.000" width="90.000" height="90.000"/>
+<rect x="211.000" y="781.000" width="90.000" height="90.000"/>
+<rect x="307.000" y="781.000" width="90.000" height="90.000"/>
+<rect x="403.000" y="781.000" width="90.000" height="90.000"/>
+<rect x="499.000" y="781.000" width="90.000" height="90.000"/>
+<rect x="1075.000" y="805.000" width="60.000" height="60.000"/>
+<rect x="1141.000" y="805.000" width="60.000" height="60.000"/>
+<rect x="979.000" y="851.000" width="60.000" height="60.000"/>
+<rect x="595.000" y="865.000" width="60.000" height="60.000"/>
+<rect x="661.000" y="865.000" width="60.000" height="60.000"/>
+<rect x="727.000" y="865.000" width="60.000" height="60.000"/>
+<rect x="793.000" y="865.000" width="60.000" height="60.000"/>
+<rect x="859.000" y="865.000" width="60.000" height="60.000"/>
+<rect x="1045.000" y="871.000" width="60.000" height="60.000"/>
+<rect x="1111.000" y="871.000" width="60.000" height="60.000"/>
+<rect x="1177.000" y="871.000" width="60.000" height="60.000"/>
+<rect x="19.000" y="877.000" width="60.000" height="60.000"/>
+<rect x="85.000" y="877.000" width="60.000" height="60.000"/>
+<rect x="151.000" y="877.000" width="60.000" height="60.000"/>
+<rect x="217.000" y="877.000" width="60.000" height="60.000"/>
+<rect x="283.000" y="877.000" width="60.000" height="60.000"/>
+<rect x="349.000" y="877.000" width="60.000" height="60.000"/>
+<rect x="415.000" y="877.000" width="60.000" height="60.000"/>
+<rect x="481.000" y="877.000" width="60.000" height="60.000"/>
+<rect x="925.000" y="917.000" width="60.000" height="60.000"/>
+<rect x="547.000" y="931.000" width="60.000" height="60.000"/>
+<rect x="613.000" y="931.000" width="60.000" height="60.000"/>
+<rect x="679.000" y="931.000" width="60.000" height="60.000"/>
+<rect x="745.000" y="931.000" width="60.000" height="60.000"/>
+<rect x="811.000" y="931.000" width="60.000" height="60.000"/>
+<rect x="991.000" y="937.000" width="60.000" height="60.000"/>
+<rect x="1057.000" y="937.000" width="60.000" height="60.000"/>
+<rect x="1123.000" y="937.000" width="60.000" height="60.000"/>
+<rect x="1189.000" y="937.000" width="60.000" height="60.000"/>
+<rect x="19.000" y="943.000" width="60.000" height="60.000"/>
+<rect x="85.000" y="943.000" width="60.000" height="60.000"/>
+<rect x="151.000" y="943.000" width="60.000" height="60.000"/>
+<rect x="217.000" y="943.000" width="60.000" height="60.000"/>
+<rect x="283.000" y="943.000" width="60.000" height="60.000"/>
+<rect x="349.000" y="943.000" width="60.000" height="60.000"/>
+<rect x="415.000" y="943.000" width="60.000" height="60.000"/>
+<rect x="481.000" y="943.000" width="60.000" height="60.000"/>
+<rect x="877.000" y="983.000" width="60.000" height="60.000"/>
+<rect x="547.000" y="997.000" width="60.000" height="60.000"/>
+<rect x="613.000" y="997.000" width="60.000" height="60.000"/>
+</g>
+<g id="marks">
+<polyline points="0.000,15.000 15.000,15.000 15.000,0.000" fill="none" stroke="#000" stroke-width="1.000" stroke-linecap="square"/>
+<polyline points="1270.000,15.000 1255.000,15.000 1255.000,0.000" fill="none" stroke="#000" stroke-width="1.000" stroke-linecap="square"/>
+<polyline points="0.000,1065.000 15.000,1065.000 15.000,1080.000" fill="none" stroke="#000" stroke-width="1.000" stroke-linecap="square"/>
+<polyline points="1270.000,1065.000 1255.000,1065.000 1255.000,1080.000" fill="none" stroke="#000" stroke-width="1.000" stroke-linecap="square"/>
+<text x="18.000" y="1062.200" font-size="8.082" fill="#000">DEMO-102 - Самоклейка белая - СБ-2 - Плоттер Mimaki CG-130AR - 2026-12-04 11.30 - лист 1/1</text>
+</g>
+</g></svg>

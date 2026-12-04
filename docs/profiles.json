@@ -1,0 +1,100 @@
+{
+  "profiles": [
+    {
+      "id": "mimaki",
+      "name": "Плоттер Mimaki CG-130AR",
+      "cutColor": [255, 0, 255],
+      "markType": "cornerTicks",
+      "mark": {
+        "sizeSmall": 15,
+        "sizeLarge": 25,
+        "sizeThreshold": 1500,
+        "intermediateFrom": 1200,
+        "intermediateStep": null,
+        "clearance": 2,
+        "strokeWidth": 1.0
+      },
+      "gapDefault": 2,
+      "bleedDefault": 3,
+      "allowRotation": true,
+      "gapBetween": "bleed",
+      "field": {
+        "mode": "roll",
+        "presets": [[1000, 0], [1070, 0], [1270, 0], [1370, 0], [1520, 0]]
+      },
+      "cutFile": {
+        "format": "cdr",
+        "marksLayer": "Слой приводочной метки FC1"
+      }
+    },
+    {
+      "id": "iecho",
+      "name": "Раскройщик iEcho TK4S3216",
+      "cutColor": [255, 0, 0],
+      "markType": "cameraDot",
+      "mark": {
+        "diameter": 6,
+        "minCount": 4,
+        "intermediateFrom": 3000,
+        "intermediateStep": 1000,
+        "clearance": 3
+      },
+      "gapDefault": 4,
+      "bleedDefault": 3,
+      "allowRotation": true,
+      "gapBetween": "cut",
+      "field": {
+        "mode": "sheet",
+        "presets": [[1600, 3200]]
+      },
+      "cutFile": {
+        "format": "dxf",
+        "includeMarks": true
+      }
+    },
+    {
+      "id": "laser",
+      "name": "Лазер (RDWorks)",
+      "cutColor": [0, 0, 255],
+      "markType": "frame",
+      "mark": {
+        "strokeWidth": 0.5,
+        "offset": 2
+      },
+      "gapDefault": 3,
+      "bleedDefault": 5,
+      "allowRotation": true,
+      "gapBetween": "bleed",
+      "field": {
+        "mode": "sheet",
+        "presets": [[600, 900]]
+      },
+      "cutFile": {
+        "format": "dxf",
+        "includeFrame": true
+      }
+    },
+    {
+      "id": "mill",
+      "name": "Фреза Multicut 3000",
+      "cutColor": [0, 160, 0],
+      "markType": "frame",
+      "mark": {
+        "strokeWidth": 0.5,
+        "offset": 5
+      },
+      "gapDefault": 8,
+      "bleedDefault": 5,
+      "allowRotation": true,
+      "gapBetween": "bleed",
+      "field": {
+        "mode": "sheet",
+        "presets": [[2100, 3100]]
+      },
+      "cutFile": {
+        "format": "dxf",
+        "includeFrame": true
+      }
+    }
+  ]
+}

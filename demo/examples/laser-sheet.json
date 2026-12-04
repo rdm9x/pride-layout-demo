@@ -1,0 +1,15 @@
+{
+  "title": "таблички из акрила с УФ-печатью",
+  "profile": "laser",
+  "field": [600, 900],
+  "gap": 3,
+  "bleed": 2,
+  "bleedEnabled": true,
+  "caption": { "project": "DEMO-101", "material": "Акрил", "assembly": "СБ-1", "date": "2026-12-04 10.00" },
+  "items": [
+    { "name": "Табличка «Выход»", "w": 200, "h": 80, "copies": 6 },
+    { "name": "Указатель «WC»", "w": 150, "h": 150, "copies": 4 },
+    { "name": "Бирка 90×50", "w": 90, "h": 50, "copies": 18 },
+    { "name": "Номерок", "w": 45, "h": 45, "copies": 24 }
+  ]
+}

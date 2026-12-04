@@ -1,0 +1,37 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net48</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <LangVersion>latest</LangVersion>
+    <RootNamespace>LayoutPlugin.App</RootNamespace>
+    <AssemblyName>LayoutPlugin.App</AssemblyName>
+    <ApplicationHighDpiMode>SystemAware</ApplicationHighDpiMode>
+    <Nullable>disable</Nullable>
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+    <!-- версия дистрибутива: показывается в заголовке панели и в имени пакета -->
+    <Version>1.0.1</Version>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Reference Include="Microsoft.CSharp" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- позволяет собирать net48 на машине без .NET Framework targeting pack -->
+    <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies" Version="1.0.3" PrivateAssets="All" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\LayoutPlugin.Core\LayoutPlugin.Core.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- палитра FineCut «FC Color»: подключается автоматически, если на машине нет FineCut -->
+    <!-- fcinks.xml не входит в публичный репозиторий (файл из установки Mimaki FineCut):
+         положите его рядом с проектом, чтобы он попал в bin -->
+    <None Include="fcinks.xml" CopyToOutputDirectory="PreserveNewest" Condition="Exists('fcinks.xml')" />
+  </ItemGroup>
+
+</Project>

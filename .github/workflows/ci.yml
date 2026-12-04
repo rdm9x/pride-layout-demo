@@ -1,0 +1,50 @@
+name: ci
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  python-demo:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Тесты порта нестинга
+        run: python -m unittest discover -s demo -v
+      - name: Бенчмарк против эталона C# v1.0.1
+        run: python demo/nest_demo.py --bench
+      - name: Примеры → SVG
+        run: for j in demo/examples/*.json; do python demo/nest_demo.py "$j"; done
+
+  csharp-parity:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: "8.0.x"
+      - name: Сборка консоли на исходниках LayoutPlugin.Core/Nesting
+        run: dotnet build demo/NestDemo -c Release
+      - name: C# и Python дают одинаковую раскладку
+        run: |
+          for j in demo/examples/*.json; do
+            dotnet run --project demo/NestDemo -c Release --no-build -- "$j" > cs.json
+            python demo/nest_demo.py "$j" --json > py.json
+            echo "$j"; python demo/compare_outputs.py cs.json py.json
+          done
+
+  plugin-build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: "8.0.x"
+      - name: Сборка плагина (net48, без CorelDRAW)
+        run: dotnet build plugin/LayoutPlugin.sln -c Release
