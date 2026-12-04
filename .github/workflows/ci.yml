@@ -48,3 +48,23 @@ jobs:
           dotnet-version: "8.0.x"
       - name: Сборка плагина (net48, без CorelDRAW)
         run: dotnet build plugin/LayoutPlugin.sln -c Release
+
+  agent-core:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: "8.0.x"
+      - name: Сборка выдержек LayoutAgent (шлюз, знания, статусы, растровый нестинг)
+        run: dotnet build agent/AgentDemo -c Release
+      - name: Самопроверки на демо-мозге agent/brain
+        run: dotnet run --project agent/AgentDemo -c Release --no-build
+      - name: Блок знаний позиции в задании помощника
+        run: dotnet run --project agent/AgentDemo -c Release --no-build -- prompt
+      - name: Растровый нестинг фигурных деталей → SVG
+        run: dotnet run --project agent/AgentDemo -c Release --no-build -- nest agent-nest.svg
+      - uses: actions/upload-artifact@v4
+        with:
+          name: agent-nest
+          path: agent-nest.svg

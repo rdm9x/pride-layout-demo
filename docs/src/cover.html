@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><link rel="stylesheet" href="base.css">
+<style>
+#frame{width:1280px;height:640px;padding:0;position:relative;overflow:hidden;background:radial-gradient(900px 500px at 85% 20%,rgba(76,141,255,.10),transparent 60%),radial-gradient(700px 500px at 75% 100%,rgba(224,128,90,.10),transparent 60%),var(--bg)}
+.l{position:absolute;left:64px;top:62px;width:520px}
+.l .kicker{font-size:14px}
+.l h1{font-size:54px;line-height:1.05;margin-top:14px;letter-spacing:-.02em}
+.l h1 span{color:#9fb6d9;font-weight:650;font-size:38px;display:block;margin-top:8px;letter-spacing:-.01em}
+.l p{color:#b4bcc9;font-size:19px;line-height:1.45;margin-top:22px}
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
+.pills span{border:1px solid #2f3644;background:#1a1e26;border-radius:20px;padding:6px 12px;font-size:14px;color:#d5dae2}
+.nums{position:absolute;left:64px;bottom:52px;display:flex;gap:26px;font-size:15px;color:var(--muted)}
+.nums b{color:var(--fg);font-size:22px;margin-right:5px}
+.r{position:absolute;right:46px;top:46px;width:620px;height:548px;background:rgba(26,30,38,.75);border:1px solid #2b313d;border-radius:20px}
+svg text{font-family:-apple-system,"SF Pro Text","Helvetica Neue",Arial,sans-serif}
+</style></head><body>
+<div id="frame">
+  <div class="l">
+    <div class="kicker">PRIDE · рекламное производство</div>
+    <h1>PRIDE Layout<span>автоматический верстальщик</span></h1>
+    <p>Заказ из Битрикса превращается в листы для печати и резки: ИИ-помощник разбирает бланк по графу производства, агент верстает в скрытом CorelDRAW, люди только решают.</p>
+    <div class="pills"><span>C# · .NET</span><span>Claude</span><span>CorelDRAW</span><span>Bitrix24</span><span>граф знаний</span></div>
+  </div>
+  <div class="nums"><span><b>13</b>этапов</span><span><b>15 с</b>цикл агента</span><span><b>0,25–0,7 $</b>разбор проекта</span></div>
+  <div class="r"><svg id="s" width="620" height="548" viewBox="0 0 620 548"></svg></div>
+</div>
+<script>
+const C={ext:'#8b95a7',agent:'#4c8dff',claude:'#e0805a',people:'#35b779'};
+const steps=[
+ ['Заказ в Битриксе','ext','смарт-процесс'],['Бланк → реестр','agent','позиции, превью'],['Разбор ИИ','claude','граф и правила'],
+ ['Вопрос менеджеру','people','только через шлюз'],['Окно печатника','people','группы и чат'],['Зрение','claude','тот ли файл, рез'],
+ ['Вёрстка в Corel','agent','нестинг, слои, метки'],['Проверка листа','claude','по превью'],['Выкладка','agent','PDF печати + рез'],
+ ['Приёмка','people','«Принять»'],['Расход и уроки','claude','20:00 → граф'],['Архив','ext','«Отпечатано»'],
+];
+const cols=3, cw=178, ch=74, gx=24, gy=50, x0=22, y0=56;
+let out=`<defs>${Object.entries(C).map(([k,v])=>`<marker id="m-${k}" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5b6578"/></marker>`).join('')}</defs>`;
+out+=`<text x="22" y="34" fill="#6b7482" font-size="12" font-weight="700" letter-spacing="1.8">ОТ ЗАКАЗА ДО АРХИВА</text>`;
+[['агент','agent'],['Claude','claude'],['люди','people'],['внешние','ext']].forEach(([t,k],i)=>{out+=`<circle cx="${330+i*70}" cy="30" r="5" fill="${C[k]}"/><text x="${340+i*70}" y="34" fill="#9aa3b2" font-size="12">${t}</text>`});
+const pos=steps.map((s,i)=>{const r=Math.floor(i/cols), c=r%2==0?i%cols:cols-1-i%cols; return {x:x0+c*(cw+gx), y:y0+r*(ch+gy)};});
+// connectors
+for(let i=0;i<steps.length-1;i++){
+  const a=pos[i], b=pos[i+1];
+  if(a.y===b.y){const dir=Math.sign(b.x-a.x); const x1=dir>0?a.x+cw:a.x, x2=dir>0?b.x:b.x+cw; out+=`<path d="M${x1+4*dir},${a.y+ch/2} L${x2-6*dir},${b.y+ch/2}" stroke="#5b6578" stroke-width="2" marker-end="url(#m-agent)"/>`;}
+  else {const x=a.x+cw/2; out+=`<path d="M${x},${a.y+ch+4} L${x},${b.y-6}" stroke="#5b6578" stroke-width="2" marker-end="url(#m-agent)"/>`;}
+}
+steps.forEach(([t,k,d],i)=>{const p=pos[i];
+  out+=`<rect x="${p.x}" y="${p.y}" width="${cw}" height="${ch}" rx="13" fill="#20252f" stroke="${C[k]}" stroke-opacity=".75" stroke-width="1.6"/>`;
+  out+=`<rect x="${p.x+7}" y="${p.y+14}" width="3" height="${ch-28}" rx="1.5" fill="${C[k]}"/>`;
+  out+=`<text x="${p.x+18}" y="${p.y+20}" fill="${C[k]}" font-size="11.5" font-weight="700">${String(i+1).padStart(2,'0')}</text>`;
+  out+=`<text x="${p.x+18}" y="${p.y+42}" fill="#eef1f6" font-size="15.5" font-weight="650">${t}</text>`;
+  out+=`<text x="${p.x+18}" y="${p.y+60}" fill="#9aa3b2" font-size="12">${d}</text>`;
+});
+document.getElementById('s').innerHTML=out;
+</script>
+</body></html>

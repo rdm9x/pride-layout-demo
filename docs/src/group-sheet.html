@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><link rel="stylesheet" href="base.css">
+<style>
+#frame{width:1440px}
+.row{display:grid;grid-template-columns:330px 40px 620px 1fr;gap:0 18px;margin-top:22px;align-items:start}
+.col-title{font-size:12px;letter-spacing:.13em;text-transform:uppercase;color:var(--faint);font-weight:700;margin-bottom:10px}
+.grp{background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.gh{display:flex;flex-wrap:wrap;gap:5px;padding:10px 11px;background:var(--panel2);border-bottom:1px solid var(--line)}
+.c{font-size:11.5px;padding:4px 8px;border-radius:6px;background:#262b34;color:#d5dae2}
+.c.m{background:#2c2440;color:#c9b3ff}
+.pos{padding:9px 12px;border-top:1px solid var(--line);font-size:12.5px}
+.pos:first-of-type{border-top:0}
+.pos b{font-weight:600} .pos div{color:var(--muted);font-size:11.5px;margin-top:2px}
+.k{font-family:"SF Mono",Menlo,monospace;font-size:11px;color:var(--faint);float:right}
+.rules{margin-top:14px;font-size:12.5px;color:var(--muted);line-height:1.55}
+.rules li{margin-left:16px}
+.rules b{color:var(--fg)}
+.arr{font-size:30px;color:#55607a;padding-top:150px;text-align:center}
+.stage{position:relative;height:560px;perspective:1800px}
+.layer{position:absolute;left:0px;width:440px;height:300px;transform-style:preserve-3d}
+.layer svg{position:absolute;inset:0;border-radius:4px;box-shadow:0 10px 40px rgba(0,0,0,.45)}
+.lab{position:absolute;right:-6px;width:136px;font-size:12.5px;color:var(--muted);line-height:1.4}
+.lab b{display:block;font-size:14px;color:var(--fg);margin-bottom:2px}
+.lab:before{content:"";position:absolute;left:-46px;top:9px;width:38px;border-top:1px dashed #55607a}
+.files{margin-top:6px;display:flex;flex-direction:column;gap:6px}
+.f{background:var(--panel);border:1px solid var(--line);border-radius:9px;padding:8px 10px;font-size:12px;color:var(--muted)}
+.f b{color:var(--fg);font-family:"SF Mono",Menlo,monospace;font-size:11.5px;font-weight:600}
+.marks{display:grid;grid-template-columns:1fr;gap:10px}
+.mk{display:flex;gap:12px;align-items:center;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:9px 10px}
+.mk div{font-size:12px;color:var(--muted);line-height:1.4}
+.mk b{color:var(--fg);font-size:13px;display:block}
+</style></head><body>
+<div id="frame">
+  <div class="kicker">LayoutAgent · группа → лист</div>
+  <h1>Как позиции разных проектов становятся одним листом</h1>
+  <div class="sub">Группа — позиции с одинаковым материалом, станком и резом. Агент раскладывает их в скрытом CorelDRAW на слои и ставит метки под станок резки.</div>
+
+  <div class="row">
+    <div>
+      <div class="col-title">Группа в окне печатника</div>
+      <div class="grp">
+        <div class="gh"><span class="c m">Самоклейка Прозрачная</span><span class="c">Рулон 1270</span><span class="c">С белилами</span><span class="c">Плоттер · по контуру</span><span class="c">Без ламинации</span></div>
+        <div class="pos"><span class="k">DEMO-101·E</span><b>Наклейка на витрину Ø90</b><div>24 шт · нанесение изнутри</div></div>
+        <div class="pos"><span class="k">DEMO-101·G</span><b>Наклейка «Открыто» 200×120</b><div>6 шт · нанесение изнутри</div></div>
+        <div class="pos"><span class="k">DEMO-103·C</span><b>Наклейка «Пульс» 160×110</b><div>10 шт · нанесение изнутри</div></div>
+      </div>
+      <ul class="rules">
+        <li><b>Ключ сборки</b> — материал + подложка + ламинация: разные никогда на один лист</li>
+        <li><b>Проекты совмещаются</b>, зона каждого обведена и подписана номером</li>
+        <li><b>Каждый файл</b> импортируется один раз, масштаб под размер позиции</li>
+        <li><b>«Изнутри»</b> → зеркало печати вместе с резом</li>
+        <li><b>Рез</b> — по контуру из макета, иначе по габариту с вылетом 2 мм</li>
+        <li><b>Нестинг</b> перебирает десятки вариантов и берёт самый короткий</li>
+      </ul>
+    </div>
+    <div class="arr">→</div>
+    <div>
+      <div class="col-title">Лист в CorelDRAW: три слоя</div>
+      <div class="stage" id="stage"></div>
+    </div>
+    <div>
+      <div class="col-title">Метки — под станок резки</div>
+      <div class="marks" id="marks"></div>
+      <div class="col-title" style="margin-top:18px">Выгрузка в папку заказа</div>
+      <div class="files">
+        <div class="f"><b>…_Самоклейка Прозрачная.pdf</b><br>печать: Печать + Белила</div>
+        <div class="f"><b>…_Самоклейка Прозрачная.cdr</b><br>рез и метки (плоттеру — CDR, остальным DXF)</div>
+        <div class="f"><b>preview.png · result.json</b><br>превью для проверки листа, предупреждения вёрстки</div>
+      </div>
+    </div>
+  </div>
+</div>
+<script>
+const W=440,H=300;
+// placements: roll 1270 wide shown across; two project zones
+const items=[];
+// DEMO-101 zone: 24 circles + 6 rects
+const zA={x:14,y:22,w:262,h:262}, zB={x:286,y:22,w:140,h:262};
+for(let r=0;r<4;r++)for(let c=0;c<6;c++)items.push({t:'c',x:zA.x+8+c*41,y:zA.y+8+r*41,s:36,z:'A'});
+for(let r=0;r<3;r++)for(let c=0;c<2;c++)items.push({t:'r',x:zA.x+8+c*126,y:zA.y+178+r*27,w:118,h:22,z:'A',txt:'ОТКРЫТО'});
+for(let r=0;r<5;r++)for(let c=0;c<2;c++)items.push({t:'r',x:zB.x+8+c*64,y:zB.y+8+r*50,w:58,h:42,z:'B',txt:'ПУЛЬС'});
+function corners(col){const L=18,o=6;return [[o,o,1,1],[W-o,o,-1,1],[o,H-o,1,-1],[W-o,H-o,-1,-1]].map(([x,y,dx,dy])=>`<path d="M${x+dx*L},${y} L${x},${y} L${x},${y+dy*L}" stroke="${col}" stroke-width="2.4" fill="none"/>`).join('')}
+function layer(kind){
+  let s=`<svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" xmlns="http://www.w3.org/2000/svg">`;
+  const bg=kind==='print'?'#fdfdfd':kind==='white'?'#c9ced8':'#f6f7f9';
+  s+=`<rect width="${W}" height="${H}" fill="${bg}" opacity="${kind==='cut'?0.92:1}"/>`;
+  for(const it of items){
+    if(kind==='print'){
+      const col=it.z==='A'?(it.t==='c'?'#b07a4a':'#2f7d5b'):'#d4456b';
+      if(it.t==='c'){s+=`<circle cx="${it.x+it.s/2}" cy="${it.y+it.s/2}" r="${it.s/2}" fill="${col}"/><circle cx="${it.x+it.s/2}" cy="${it.y+it.s/2}" r="${it.s/5}" fill="#5a3b22"/>`}
+      else{s+=`<rect x="${it.x}" y="${it.y}" width="${it.w}" height="${it.h}" rx="5" fill="${col}"/><text x="${it.x+it.w/2}" y="${it.y+it.h/2+4}" font-size="${it.z==='A'?11:10}" font-weight="700" fill="#fff" text-anchor="middle" transform="translate(${2*(it.x+it.w/2)},0) scale(-1,1)" font-family="Helvetica,Arial">${it.txt}</text>`}
+    } else if(kind==='white'){
+      if(it.t==='c') s+=`<circle cx="${it.x+it.s/2}" cy="${it.y+it.s/2}" r="${it.s/2}" fill="#fff"/>`; else s+=`<rect x="${it.x}" y="${it.y}" width="${it.w}" height="${it.h}" rx="5" fill="#fff"/>`;
+    } else {
+      if(it.t==='c') s+=`<circle cx="${it.x+it.s/2}" cy="${it.y+it.s/2}" r="${it.s/2}" fill="none" stroke="#e6007e" stroke-width="1.2"/>`; else s+=`<rect x="${it.x}" y="${it.y}" width="${it.w}" height="${it.h}" rx="5" fill="none" stroke="#e6007e" stroke-width="1.2"/>`;
+    }
+  }
+  if(kind==='print'){
+    for(const [z,n] of [[zA,'DEMO-101'],[zB,'DEMO-103']]){s+=`<rect x="${z.x}" y="${z.y}" width="${z.w}" height="${z.h}" fill="none" stroke="#8a93a3" stroke-width="0.8"/><text x="${z.x+3}" y="${z.y+z.h+10}" font-size="8.5" fill="#556" font-family="Helvetica,Arial">${n}</text>`}
+    s+=`<text x="34" y="14" font-size="7.5" fill="#667" font-family="Helvetica,Arial">(AI)_DEMO-101+DEMO-103 · Самоклейка Прозрачная · 1270 × 1840 мм</text>`;
+  }
+  if(kind==='cut') s+=corners('#111');
+  return s+'</svg>';
+}
+const st=document.getElementById('stage');
+const L=[['cut','Рез','контуры hairline в цвете станка + уголки FineCut',40],['white','Белила','подложка под печать на прозрачной плёнке',190],['print','Печать','макеты зеркально, зоны и подписи проектов',340]];
+let html='';
+L.forEach(([k,t,d,top],i)=>{
+  html+=`<div class="layer" style="top:${top-60}px;transform:rotateX(58deg) rotateZ(-32deg) scale(.8)">${layer(k)}</div>`;
+});
+L.forEach(([k,t,d,top])=>{ html+=`<div class="lab" style="top:${top+40}px"><b>${t}</b>${d}</div>`; });
+st.innerHTML=html;
+// marks per machine
+function mini(kind){
+  const w=120,h=80; let s=`<svg width="${w}" height="${h}" viewBox="0 0 ${w} ${h}"><rect width="${w}" height="${h}" rx="3" fill="#f6f7f9"/>`;
+  for(let r=0;r<2;r++)for(let c=0;c<3;c++) s+=`<rect x="${22+c*27}" y="${20+r*22}" width="22" height="17" rx="3" fill="none" stroke="#e6007e" stroke-width="1"/>`;
+  if(kind==='corner'){const o=6,Lc=11;[[o,o,1,1],[w-o,o,-1,1],[o,h-o,1,-1],[w-o,h-o,-1,-1]].forEach(([x,y,dx,dy])=>s+=`<path d="M${x+dx*Lc},${y} L${x},${y} L${x},${y+dy*Lc}" stroke="#111" stroke-width="2" fill="none"/>`)}
+  if(kind==='circle'){[[8,8],[w-8,8],[8,h-8],[w-8,h-8]].forEach(([x,y])=>s+=`<circle cx="${x}" cy="${y}" r="3.6" fill="#111"/>`)}
+  if(kind==='frame'){s+=`<rect x="7" y="7" width="${w-14}" height="${h-14}" fill="none" stroke="#111" stroke-width="1.2"/>`}
+  return s+'</svg>';
+}
+document.getElementById('marks').innerHTML=[
+ ['corner','Плоттер','уголки FineCut по углам сборки; файл реза CDR'],
+ ['circle','Раскройщик iEcho','круги Ø6 по углам, по камере; DXF'],
+ ['frame','Лазер и фреза','рамка прицеливания вокруг сборки; DXF'],
+].map(([k,t,d])=>`<div class="mk">${mini(k)}<div><b>${t}</b>${d}</div></div>`).join('');
+</script>
+</body></html>

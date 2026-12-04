@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><link rel="stylesheet" href="base.css">
+<style>
+#frame{width:1440px}
+.grid{display:grid;grid-template-columns:300px 1fr 1fr 1fr 1fr 150px;column-gap:10px;margin-top:22px;position:relative}
+.hd{font-size:12.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:10px 12px;border-radius:10px 10px 0 0;display:flex;align-items:center}
+.hd.ext{color:var(--ext);background:var(--ext-s)} .hd.agent{color:var(--agent);background:var(--agent-s)}
+.hd.claude{color:var(--claude);background:var(--claude-s)} .hd.people{color:var(--people);background:var(--people-s)}
+.hd.plain{color:var(--faint)}
+.lane{background:rgba(255,255,255,.018)}
+.lane.ext{background:rgba(139,149,167,.05)} .lane.agent{background:rgba(76,141,255,.05)} .lane.claude{background:rgba(224,128,90,.055)} .lane.people{background:rgba(53,183,121,.05)}
+.row{display:contents}
+.st{display:flex;gap:12px;align-items:flex-start;padding:9px 6px 9px 0;position:relative}
+.num{flex:none;width:30px;height:30px;border-radius:50%;background:var(--panel2);border:1px solid var(--line);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:13.5px;position:relative;z-index:2}
+.st .t{font-weight:650;font-size:15px;line-height:1.25}
+.st .d{color:var(--muted);font-size:12.5px;margin-top:2px;line-height:1.35}
+.cell{padding:6px 6px;display:flex;align-items:center}
+.pill{border-radius:9px;padding:7px 10px;font-size:12.5px;line-height:1.35;width:100%}
+.pill.ext{background:var(--ext-s);border:1px solid rgba(139,149,167,.35)}
+.pill.agent{background:var(--agent-s);border:1px solid rgba(76,141,255,.45)}
+.pill.claude{background:var(--claude-s);border:1px solid rgba(224,128,90,.5)}
+.pill.people{background:var(--people-s);border:1px solid rgba(53,183,121,.45)}
+.when{font-size:12px;color:var(--muted);padding:9px 0 9px 6px;line-height:1.35;display:flex;flex-direction:column;justify-content:center}
+.when b{color:var(--fg);font-weight:650}
+.cost{color:var(--claude);font-weight:700}
+.rail{position:absolute;left:15px;top:60px;bottom:22px;width:2px;background:linear-gradient(var(--line),var(--line))}
+.sep{grid-column:1/-1;height:1px;background:var(--line);opacity:.55}
+.phase{grid-column:1/-1;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--faint);font-weight:700;padding:12px 0 2px 44px}
+.foot{display:flex;gap:28px;margin-top:22px;color:var(--muted);font-size:13px;border-top:1px solid var(--line);padding-top:16px}
+.foot b{color:var(--fg)}
+</style></head><body>
+<div id="frame">
+  <div class="kicker">LayoutAgent · 13 этапов</div>
+  <h1>От проекта в Битриксе до принятого листа и архива</h1>
+  <div class="sub">Кто что делает на каждом этапе: агент на ПК в цеху, Claude (ИИ-помощник), люди и внешние системы.</div>
+
+  <div class="grid">
+    <div class="rail"></div>
+    <div class="hd plain">Этап</div>
+    <div class="hd ext">Внешние системы</div>
+    <div class="hd agent">Агент (код, сам)</div>
+    <div class="hd claude">Claude</div>
+    <div class="hd people">Люди</div>
+    <div class="hd plain">Когда · цена</div>
+
+    <div class="phase">Приём заказа</div>
+    <div class="row">
+      <div class="st"><div class="num">1</div><div><div class="t">Битрикс отдаёт проекты</div><div class="d">бланк заказа + папка проекта</div></div></div>
+      <div class="cell lane ext"><div class="pill ext">Смарт-процесс «Производство»: стадии «Готово к запуску» и «В печати»</div></div>
+      <div class="cell lane agent"><div class="pill agent">Реестр проектов в работе, ссылки на бланк и папку</div></div>
+      <div class="cell lane claude"></div><div class="cell lane people"></div>
+      <div class="when"><b>каждые 5 мин</b></div>
+    </div>
+    <div class="row">
+      <div class="st"><div class="num">2</div><div><div class="t">Реестр вёрстки</div><div class="d">позиция бланка → строка «Очереди»</div></div></div>
+      <div class="cell lane ext"><div class="pill ext">Google-таблицы: бланки менеджеров, «Реестр вёрстки»</div></div>
+      <div class="cell lane agent"><div class="pill agent">Строка на позицию, картинка в «Превью», статус «Новая»</div></div>
+      <div class="cell lane claude"></div><div class="cell lane people"></div>
+      <div class="when"><b>каждые 5 мин</b></div>
+    </div>
+
+    <div class="phase">Проверка до производства</div>
+    <div class="row">
+      <div class="st"><div class="num">3</div><div><div class="t">Разбор помощником</div><div class="d">поля за печатника + макет к каждой позиции</div></div></div>
+      <div class="cell lane ext"></div>
+      <div class="cell lane agent"><div class="pill agent">Досье: бланк, папка, библиотека клиента, картинки, правила, карточка</div></div>
+      <div class="cell lane claude"><div class="pill claude">Материал, рулон, печать, станок, рез, нанесение; вопрос — только через шлюз</div></div>
+      <div class="cell lane people"></div>
+      <div class="when"><b>по кнопке / сам</b><span class="cost">0,25–0,7 $ / проект</span></div>
+    </div>
+    <div class="row">
+      <div class="st"><div class="num">4</div><div><div class="t">Вопросы менеджеру</div><div class="d">одним сообщением на проект</div></div></div>
+      <div class="cell lane ext"><div class="pill ext">«Бот вёрстки» в чате Битрикс24</div></div>
+      <div class="cell lane agent"><div class="pill agent">Напоминания, снятие вопроса, если файл появился</div></div>
+      <div class="cell lane claude"><div class="pill claude">Разбирает ответ по пунктам, переспрашивает</div></div>
+      <div class="cell lane people"><div class="pill people">Менеджер отвечает словами</div></div>
+      <div class="when"><b>раз в 2 ч, 9–19</b>не больше 3 раз</div>
+    </div>
+    <div class="row">
+      <div class="st"><div class="num">5</div><div><div class="t">Окно печатника</div><div class="d">сборка по группам материала</div></div></div>
+      <div class="cell lane ext"></div>
+      <div class="cell lane agent"><div class="pill agent">Веб-окно: проекты · группы позиций · чат</div></div>
+      <div class="cell lane claude"><div class="pill claude">Чат: «самоклейку на рулон 1270» → правка полей</div></div>
+      <div class="cell lane people"><div class="pill people">Печатник правит поля, отвечает, откладывает</div></div>
+      <div class="when"><b>в цеху и снаружи</b>события онлайн</div>
+    </div>
+    <div class="row">
+      <div class="st"><div class="num">6</div><div><div class="t">«Сверстать»</div><div class="d">позиции уходят пакетом</div></div></div>
+      <div class="cell lane ext"></div>
+      <div class="cell lane agent"><div class="pill agent">Пакет: «В пакете» → очередь вёрстки</div></div>
+      <div class="cell lane claude"></div>
+      <div class="cell lane people"><div class="pill people">Кнопка в окне или галочки в реестре</div></div>
+      <div class="when"><b>по кнопке</b>галочки — после 3 мин тишины</div>
+    </div>
+
+    <div class="phase">Вёрстка</div>
+    <div class="row">
+      <div class="st"><div class="num">7</div><div><div class="t">Зрение: проверка файлов</div><div class="d">тот ли файл, правильный ли рез</div></div></div>
+      <div class="cell lane ext"></div>
+      <div class="cell lane agent"><div class="pill agent">Картинка файла с найденной линией реза</div></div>
+      <div class="cell lane claude"><div class="pill claude">Смотрит каждый макет; сомнение → вопрос печатнику</div></div>
+      <div class="cell lane people"></div>
+      <div class="when"><b>фон: до 6 строк/мин</b><span class="cost">~0,2 $ / шаг</span></div>
+    </div>
+    <div class="row">
+      <div class="st"><div class="num">8</div><div><div class="t">Вёрстка в CorelDRAW</div><div class="d">скрытый Corel, без человека</div></div></div>
+      <div class="cell lane ext"><div class="pill ext">CorelDRAW 2022 (скрытый, через COM)</div></div>
+      <div class="cell lane agent"><div class="pill agent">Группа → библиотека → контур реза → нестинг (десятки вариантов) → слои и метки → CDR, PDF, DXF</div></div>
+      <div class="cell lane claude"></div><div class="cell lane people"></div>
+      <div class="when"><b>лимит 10 мин</b>+ надбавка за копии</div>
+    </div>
+    <div class="row">
+      <div class="st"><div class="num">9</div><div><div class="t">Проверка листа</div><div class="d">по превью готового листа</div></div></div>
+      <div class="cell lane ext"></div>
+      <div class="cell lane agent"><div class="pill agent">Предупреждения вёрстки из result.json</div></div>
+      <div class="cell lane claude"><div class="pill claude">Всё ли легло, нет ли реза в печати, зеркало, размеры</div></div>
+      <div class="cell lane people"></div>
+      <div class="when"><b>после вёрстки</b><span class="cost">~0,2 $ / лист</span></div>
+    </div>
+    <div class="row">
+      <div class="st"><div class="num">10</div><div><div class="t">Выкладка</div><div class="d">в папку заказа на файловом сервере</div></div></div>
+      <div class="cell lane ext"><div class="pill ext">Файловый сервер: «В печать\LayoutAgent\&lt;материал&gt;»</div></div>
+      <div class="cell lane agent"><div class="pill agent">Печать, рез и CDR рядом; прежняя вёрстка → «архив»</div></div>
+      <div class="cell lane claude"></div><div class="cell lane people"></div>
+      <div class="when"><b>сразу</b></div>
+    </div>
+
+    <div class="phase">После вёрстки</div>
+    <div class="row">
+      <div class="st"><div class="num">11</div><div><div class="t">Приёмка печатником</div><div class="d">«Принять» / «Есть замечания»</div></div></div>
+      <div class="cell lane ext"><div class="pill ext">Строка реестра и буква позиции в бланке — зелёные</div></div>
+      <div class="cell lane agent"><div class="pill agent">Позиция верстается снова</div></div>
+      <div class="cell lane claude"><div class="pill claude">Замечание словами → правка полей</div></div>
+      <div class="cell lane people"><div class="pill people">Печатник принимает сразу несколько листов</div></div>
+      <div class="when"><b>по кнопке</b></div>
+    </div>
+    <div class="row">
+      <div class="st"><div class="num">12</div><div><div class="t">Расход и уроки</div><div class="d">материал по проектам + чему научил прогон</div></div></div>
+      <div class="cell lane ext"></div>
+      <div class="cell lane agent"><div class="pill agent">Расход: рулон в пог. м, лист — долей листа</div></div>
+      <div class="cell lane claude"><div class="pill claude">Черновики уроков: что поправил печатник</div></div>
+      <div class="cell lane people"><div class="pill people">Технолог: «для клиента» или «общее правило»</div></div>
+      <div class="when"><b>уроки в 20:00</b>каждый день</div>
+    </div>
+    <div class="row">
+      <div class="st"><div class="num">13</div><div><div class="t">Архив</div><div class="d">отпечатанное уходит из очереди</div></div></div>
+      <div class="cell lane ext"><div class="pill ext">Битрикс: «Отпечатано / в очереди ПОС»</div></div>
+      <div class="cell lane agent"><div class="pill agent">Строки «Очередь» → «Архив»</div></div>
+      <div class="cell lane claude"></div><div class="cell lane people"></div>
+      <div class="when"><b>каждые 5 мин</b></div>
+    </div>
+  </div>
+  <div class="foot">
+    <span>Главный цикл агента — <b>каждые 15 с</b></span>
+    <span>Фон (размеры, папки, зрение) — <b>раз в минуту</b></span>
+    <span>Чистка старых результатов — <b>раз в 6 ч</b></span>
+    <span>Сторож автозапуска — <b>раз в 5 мин</b></span>
+  </div>
+</div>
+</body></html>

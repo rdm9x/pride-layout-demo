@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><link rel="stylesheet" href="base.css">
+<style>
+#frame{width:1440px;position:relative}
+.wrap{display:grid;grid-template-columns:420px 60px 430px 60px 1fr;margin-top:24px;align-items:stretch}
+.col-title{font-size:12px;letter-spacing:.13em;text-transform:uppercase;color:var(--faint);font-weight:700;margin-bottom:10px}
+.src{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin-bottom:10px;position:relative}
+.src h3{font-size:15px;font-weight:700;display:flex;align-items:center;gap:8px}
+.src p{color:var(--muted);font-size:12.5px;line-height:1.45;margin-top:5px}
+.tag{display:inline-block;font-family:"SF Mono",Menlo,monospace;font-size:11px;padding:2px 6px;border-radius:6px;background:#262c37;color:#c9d1dd;margin:4px 4px 0 0}
+.src.graph{border-color:rgba(160,120,255,.6);background:linear-gradient(180deg,rgba(160,120,255,.13),rgba(160,120,255,.04))}
+.src.graph h3{color:#c4a8ff}
+.badge{font-size:10.5px;font-weight:700;padding:2px 7px;border-radius:20px;background:rgba(160,120,255,.2);color:#c4a8ff;letter-spacing:.04em}
+.arrow{display:flex;align-items:center;justify-content:center;color:#55607a;font-size:30px}
+.box{border-radius:14px;padding:14px 16px;margin-bottom:12px}
+.box h3{font-size:15px;font-weight:700}
+.box ul{list-style:none;margin-top:6px}
+.box li{font-size:12.5px;color:var(--muted);line-height:1.5;padding-left:14px;position:relative}
+.box li:before{content:"";position:absolute;left:2px;top:8px;width:5px;height:5px;border-radius:50%;background:currentColor;opacity:.6}
+.box.agent{background:var(--agent-s);border:1px solid rgba(76,141,255,.45)} .box.agent h3{color:#8cb4ff}
+.box.claude{background:var(--claude-s);border:1px solid rgba(224,128,90,.5)} .box.claude h3{color:#f0a382}
+.box.gate{background:rgba(242,184,75,.1);border:1px solid rgba(242,184,75,.5)} .box.gate h3{color:var(--warn)}
+.box.out{background:var(--people-s);border:1px solid rgba(53,183,121,.45)} .box.out h3{color:#6fd3a0}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px}
+.split div{background:rgba(0,0,0,.18);border-radius:9px;padding:8px 10px;font-size:12px;color:var(--muted);line-height:1.45}
+.split b{display:block;color:var(--fg);font-size:12px;margin-bottom:2px}
+.down{text-align:center;color:#55607a;font-size:22px;margin:-6px 0 4px}
+.loop{margin-top:22px;border:1px dashed #3a4252;border-radius:16px;padding:16px 18px 18px;position:relative}
+.loop .col-title{margin-bottom:12px}
+.steps{display:flex;align-items:stretch;gap:0}
+.step{flex:1;background:var(--panel);border:1px solid var(--line);border-radius:11px;padding:10px 12px;font-size:12.5px;line-height:1.4;color:var(--muted)}
+.step b{color:var(--fg);display:block;font-size:13.5px;margin-bottom:3px}
+.step.p{border-color:rgba(53,183,121,.5)} .step.c{border-color:rgba(224,128,90,.55)} .step.g{border-color:rgba(160,120,255,.6)} .step.a{border-color:rgba(76,141,255,.5)}
+.sa{flex:none;width:30px;display:flex;align-items:center;justify-content:center;color:#55607a;font-size:20px}
+.who{font-size:10.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;margin-bottom:4px}
+.who.p{color:var(--people)} .who.c{color:var(--claude)} .who.g{color:#c4a8ff} .who.a{color:var(--agent)}
+.back{margin-top:10px;font-size:12.5px;color:#c4a8ff;display:flex;align-items:center;gap:10px}
+.back:before{content:"";flex:1;height:2px;background:repeating-linear-gradient(90deg,rgba(160,120,255,.7) 0 6px,transparent 6px 11px)}
+.back:after{content:"↩";font-size:18px}
+</style></head><body>
+<div id="frame">
+  <div class="kicker">LayoutAgent · слой знаний</div>
+  <h1>Помощник работает не «по памяти», а по графу производства</h1>
+  <div class="sub">Перед каждым вызовом агент собирает задание из графа, правил технолога, карточки клиента, уроков и данных проекта;
+  ответ проходит шлюз, а правки людей возвращаются в граф уроками.</div>
+
+  <div class="wrap">
+    <div>
+      <div class="col-title">Знания (brain\, markdown + YAML)</div>
+      <div class="src graph"><h3>Граф производства <span class="badge">общий с pride-pipeline</span></h3>
+        <p>Пакет помощника — срез того же графа, по которому считаются ТЗ и себестоимость. Узлы, которые названы в позиции, кладутся в задание целиком, остальное Claude находит сам через Grep/Read.</p>
+        <span class="tag">МАТЕРИАЛ.</span><span class="tag">ВИД.</span><span class="tag">ИЗДЕЛИЕ.</span><span class="tag">НАНЕСЕНИЕ.</span><span class="tag">СПОСОБ.</span><span class="tag">СТАНОК.</span><span class="tag">ОПЕРАЦИЯ.</span></div>
+      <div class="src"><h3>Правила технолога</h3>
+        <p>СВОД [Д] — первым блоком в каждом проходе. Правила «общее: да» — целиком, остальные — строкой со ссылкой; служебные правила графа в проход не идут.</p>
+        <span class="tag">СВОД.md</span><span class="tag">ПРАВИЛО.Верстка …</span></div>
+      <div class="src"><h3>Карточки клиентов</h3>
+        <p>Опыт прошлых прогонов одного клиента: [Д] — подтверждено технологом, [Н] — наблюдение. Выбирается по компании в Битриксе, папке клиента или заголовку бланка.</p>
+        <span class="tag">КЛИЕНТ.&lt;имя&gt;.md</span></div>
+      <div class="src"><h3>Уроки клиента</h3>
+        <p>Вкладка «Уроки» реестра: правилом для разбора становится только принятый урок, черновики ждут технолога.</p></div>
+      <div class="src"><h3>Шлюз вопросов</h3>
+        <p>Таблица для людей, которую читает код: вид вопроса → обязательные источники, кому вопрос, запретные слова.</p>
+        <span class="tag">шлюз.md</span></div>
+    </div>
+
+    <div class="arrow">→</div>
+
+    <div>
+      <div class="col-title">Задание помощнику</div>
+      <div class="box agent"><h3>Агент собирает досье проекта</h3>
+        <div class="split">
+          <div><b>Системная часть (кэшируется)</b>инструкция прохода · свод · общие правила · справочники</div>
+          <div><b>Сообщение (проект)</b>бланк и примечания печатника · карточка · уроки · папка и архивы · библиотека клиента · кандидаты по размеру · картинки макетов · листы в «В печать»</div>
+        </div>
+        <ul style="margin-top:8px"><li>у каждого источника состояние: дано · пусто · недоступно · нет у клиента</li></ul>
+      </div>
+      <div class="down">↓</div>
+      <div class="box claude"><h3>Claude: <span style="font-family:SF Mono,Menlo,monospace;font-size:13px">claude -p --json-schema</span></h3>
+        <ul><li>только Read, Glob, Grep — читает знания, папки и картинки, ничего не меняет</li>
+            <li>ответ строго по JSON-схеме: поля позиции, сигнал, вопрос, что проверено, цитаты</li>
+            <li>подписка аккаунта, без API-ключа; лимит → пауза 5 → 15 → 30 → 60 мин</li></ul></div>
+      <div class="down">↓</div>
+      <div class="box gate"><h3>Шлюз (код)</h3>
+        <ul><li>вопрос без просмотра обязательных источников → один переспрос с «# Шлюз не пропустил»</li>
+            <li>2–4 кнопки, один «?», без имён полей и поручений печатнику</li>
+            <li>расхождение чисел — только с дословными цитатами, которые есть в задании</li>
+            <li>про станки вопросов нет — «никому», остаётся умолчание</li></ul></div>
+    </div>
+
+    <div class="arrow">→</div>
+
+    <div>
+      <div class="col-title">Результат</div>
+      <div class="box out"><h3>Строка реестра</h3>
+        <ul><li>материал, толщина, рулон</li><li>способ печати, нанесение</li><li>станок печати и резки</li><li>рез, ламинация / накатка</li><li>файлы и тираж по вариантам</li><li>«Как понял» и «Проверить»</li></ul></div>
+      <div class="box out" style="background:rgba(242,184,75,.08);border-color:rgba(242,184,75,.45)"><h3 style="color:var(--warn)">Вопрос — адресату по виду</h3>
+        <ul><li>файл, тираж, содержимое, заказ → менеджеру в Битрикс</li><li>рулон, рез, пропорции макета → печатнику в окно</li></ul></div>
+      <div class="box" style="border:1px solid var(--line);background:var(--panel)"><h3>Тот же слой знаний читают</h3>
+        <ul><li>зрение — проверка файлов до вёрстки</li><li>проверка готового листа</li><li>чат окна печатника</li><li>разбор ответа менеджера</li></ul></div>
+    </div>
+  </div>
+
+  <div class="loop">
+    <div class="col-title">Обратная связь: как правки людей становятся знаниями</div>
+    <div class="steps">
+      <div class="step p"><div class="who p">люди</div><b>Печатник правит</b>поле, рулон, рез, отвечает на вопрос, пишет замечание к листу</div>
+      <div class="sa">→</div>
+      <div class="step c"><div class="who c">Claude · 20:00</div><b>Черновики уроков</b>что предложил помощник и что оставил человек; условие · действие · частное</div>
+      <div class="sa">→</div>
+      <div class="step p"><div class="who p">технолог</div><b>«Принять»</b>урок для клиента или общее правило</div>
+      <div class="sa">→</div>
+      <div class="step a"><div class="who a">Claude + агент · раз в 6 ч</div><b>Обобщение</b>урок → условие и действие; код ищет то же условие у других клиентов → карточка «Сделать общим?»</div>
+      <div class="sa">→</div>
+      <div class="step g"><div class="who g">граф</div><b>Карточка клиента или правило</b>новое общее правило — «испытание 0/5»: обычное после 5 подтверждений печатника</div>
+    </div>
+    <div class="back">в следующий разбор — уже как знание</div>
+  </div>
+</div>
+</body></html>

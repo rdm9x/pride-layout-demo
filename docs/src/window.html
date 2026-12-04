@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><link rel="stylesheet" href="base.css">
+<style>
+:root{--bg:#0f1115;--p:#171a20;--p2:#1d2128;--ln:#272c35;--fg:#eceef2;--mu:#a4abb7;--fa:#6c7480;--ac:#5b8def;--ok:#4ade80;--wa:#fbbf24;--da:#f87171}
+#frame{padding:0;background:#0b0d10;width:1440px}
+.win{width:1440px;height:780px;background:var(--bg);display:grid;grid-template-rows:46px 1fr;font-size:13px;overflow:hidden}
+.top{display:flex;align-items:center;gap:16px;padding:0 18px;border-bottom:1px solid var(--ln);background:var(--p)}
+.top .brand{font-weight:750;font-size:15px}
+.top .st{color:var(--mu);font-size:12.5px}
+.top .st i{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--ok);margin-right:6px}
+.top .sp{flex:1}
+.top .who{color:var(--mu);font-size:12.5px;border:1px solid var(--ln);border-radius:8px;padding:5px 10px}
+.cols{display:grid;grid-template-columns:270px 1fr 380px;min-height:0}
+.left{border-right:1px solid var(--ln);padding:12px 10px;overflow:hidden}
+.filter{background:var(--p2);border:1px solid var(--ln);border-radius:8px;padding:7px 10px;color:var(--fa);margin-bottom:10px}
+.prj{border-radius:10px;padding:9px 10px;margin-bottom:6px;border:1px solid transparent}
+.prj.on{background:var(--p2);border-color:var(--ln)}
+.prj .n{display:flex;gap:6px;align-items:baseline}
+.prj .n b{font-size:13px}
+.prj .n span{color:var(--mu);font-size:12.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.prj .v{font-size:11.5px;margin-top:4px;font-weight:600}
+.v.ok{color:var(--ok)} .v.wa{color:var(--wa)} .v.mu{color:var(--mu)} .v.ac{color:var(--ac)}
+.chips{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px}
+.c{font-size:11px;padding:3px 7px;border-radius:6px;background:#262b34;color:#d5dae2;white-space:nowrap}
+.c.mat{background:#1c3049;color:#9cc4ff} .c.mat2{background:#3b2a12;color:#f9c46b} .c.mat3{background:#2c2440;color:#c9b3ff} .c.mat4{background:#173528;color:#86e0ae}
+.c.q{background:#3a2a0a;color:var(--wa);font-weight:700}
+.mid{padding:12px 16px;overflow:hidden;display:flex;flex-direction:column;min-width:0}
+.mh{display:flex;align-items:baseline;gap:10px;margin-bottom:10px}
+.mh h2{font-size:16px}
+.mh span{color:var(--mu);font-size:12.5px}
+.mh .sp{flex:1}
+.btn{border:1px solid var(--ln);background:var(--p2);color:var(--fg);border-radius:8px;padding:6px 11px;font-size:12.5px;font-weight:600;white-space:nowrap}
+.btn.pri{background:var(--ac);border-color:var(--ac);color:#0b1220}
+.btn.okb{background:rgba(74,222,128,.15);border-color:rgba(74,222,128,.5);color:var(--ok)}
+.grp{background:var(--p);border:1px solid var(--ln);border-radius:12px;margin-bottom:10px;overflow:hidden}
+.gh{display:flex;flex-wrap:wrap;gap:5px;padding:9px 11px;border-bottom:1px solid var(--ln);background:var(--p2);align-items:center}
+.gh .c{font-size:11.5px;padding:4px 8px}
+.gh .cnt{margin-left:auto;color:var(--mu);font-size:12px}
+.pos{display:grid;grid-template-columns:44px 1fr auto auto;gap:12px;align-items:center;padding:8px 11px;border-top:1px solid var(--ln)}
+.pos:first-of-type{border-top:0}
+.th{width:44px;height:34px;border-radius:6px;background:#fff;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.pos .t b{font-size:13px;font-weight:600}
+.pos .t div{color:var(--mu);font-size:11.5px;margin-top:2px}
+.key{color:var(--fa);font-size:11.5px;font-family:"SF Mono",Menlo,monospace}
+.flag{font-size:11px;font-weight:700;padding:3px 7px;border-radius:6px}
+.flag.wa{background:#3a2a0a;color:var(--wa)} .flag.ok{background:#14301f;color:var(--ok)} .flag.mu{background:#262b34;color:var(--mu)}
+.foot{margin-top:auto;display:flex;align-items:center;gap:12px;border-top:1px solid var(--ln);padding-top:10px;color:var(--mu);font-size:12.5px}
+.foot .sp{flex:1}
+.right{border-left:1px solid var(--ln);display:flex;flex-direction:column;background:var(--p);min-height:0}
+.rh{padding:12px 14px;border-bottom:1px solid var(--ln)}
+.rh b{font-size:14px}
+.rh div{color:var(--mu);font-size:12px;margin-top:2px}
+.chat{flex:1;padding:12px;display:flex;flex-direction:column;gap:10px;overflow:hidden}
+.card{border-radius:12px;padding:11px 12px;border:1px solid var(--ln);background:var(--p2)}
+.card.q{border-color:rgba(251,191,36,.45);background:rgba(251,191,36,.06)}
+.card .k{font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--wa);margin-bottom:5px}
+.card .k.ok{color:var(--ok)}
+.card p{line-height:1.45}
+.card .src{color:var(--mu);font-size:11.5px;margin-top:6px;line-height:1.4}
+.opts{display:flex;flex-direction:column;gap:5px;margin-top:9px}
+.opt{border:1px solid var(--ln);border-radius:8px;padding:7px 10px;background:var(--p);font-size:12.5px}
+.opt.rec{border-color:rgba(91,141,239,.7);background:rgba(91,141,239,.12)}
+.opt.rec:after{content:"рекомендую";float:right;color:var(--ac);font-size:11px;font-weight:700}
+.msg{max-width:88%;padding:8px 11px;border-radius:12px;line-height:1.45}
+.msg.me{align-self:flex-end;background:var(--ac);color:#0b1220;font-weight:600;border-bottom-right-radius:4px}
+.msg.ai{align-self:flex-start;background:var(--p2);border:1px solid var(--ln);border-bottom-left-radius:4px}
+.sheet{display:flex;gap:10px;margin-top:8px;align-items:center}
+.sheet .pv{width:96px;height:64px;border-radius:6px;background:#fff;flex:none;padding:4px;display:flex;flex-wrap:wrap;gap:2px;align-content:flex-start}
+.pv i{display:block;border:1px solid #e6007e}
+.inp{margin:0 12px 12px;border:1px solid var(--ln);border-radius:10px;padding:10px 12px;color:var(--fa);display:flex;justify-content:space-between;background:var(--p2)}
+.inp b{color:var(--ac)}
+.note{position:absolute;right:18px;bottom:12px;font-size:11px;color:#6c7480}
+</style></head><body>
+<div id="frame"><div class="win">
+  <div class="top">
+    <span class="brand">Вёрстка PRIDE</span>
+    <span class="st"><i></i>Битрикс и бланки прочитаны · обновлено 14:32</span>
+    <span class="st">5 проектов · 23 позиции · 2 вопроса</span>
+    <span class="sp"></span>
+    <span class="who">Печатник: Демо ▾</span>
+  </div>
+  <div class="cols">
+    <div class="left">
+      <div class="filter">Найти проект или клиента…</div>
+      <div class="prj on"><div class="n"><b>DEMO-101</b><span>Кофейня «Зерно»</span></div>
+        <div class="v ok">✓ Проверен, можно верстать</div>
+        <div class="chips"><span class="c mat">Самоклейка Белая</span><span class="c mat3">Самоклейка Прозрачная</span></div></div>
+      <div class="prj"><div class="n"><b>DEMO-102</b><span>Пекарня «Колосок»</span></div>
+        <div class="v wa">● Ждём менеджера · 1 вопрос</div>
+        <div class="chips"><span class="c mat">Самоклейка Белая</span><span class="c mat4">Баннер Литой</span></div></div>
+      <div class="prj"><div class="n"><b>DEMO-103</b><span>Фитнес-клуб «Пульс»</span></div>
+        <div class="v wa">● Есть вопрос печатнику</div>
+        <div class="chips"><span class="c mat2">ПВХ 5 мм</span><span class="c mat">Самоклейка Белая</span></div></div>
+      <div class="prj"><div class="n"><b>DEMO-104</b><span>Книжный «Абзац»</span></div>
+        <div class="v ac">◌ Помощник разбирает…</div>
+        <div class="chips"><span class="c mat">Самоклейка Белая</span><span class="c">Акрил 3 мм</span></div></div>
+      <div class="prj"><div class="n"><b>DEMO-105</b><span>Цветочная лавка «Флокс»</span></div>
+        <div class="v mu">Сверстано · ждёт приёмки</div>
+        <div class="chips"><span class="c mat4">Баннер Литой</span></div></div>
+    </div>
+
+    <div class="mid">
+      <div class="mh"><h2>Сборка</h2><span>DEMO-101 + DEMO-103 + DEMO-104 · 6 позиций · 3 группы</span><span class="sp"></span><span class="btn">Очистить</span></div>
+
+      <div class="grp">
+        <div class="gh"><span class="c mat">Самоклейка Белая</span><span class="c">Рулон 1270</span><span class="c">Обычная</span><span class="c">УФ рулонный</span><span class="c">Плоттер · по контуру</span><span class="c">Без ламинации</span><span class="cnt">3 проекта → совмещаются</span></div>
+        <div class="pos"><div class="th"><svg width="30" height="30"><circle cx="15" cy="15" r="13" fill="#c08b5c"/><circle cx="15" cy="15" r="6" fill="#5a3b22"/></svg></div>
+          <div class="t"><b>Стикер «Зерно» Ø90</b><div>120 шт · макет «sticker_zerno_90.pdf» · рез по контуру из макета</div></div><span class="key">DEMO-101·C</span><span class="flag ok">готово к запуску</span></div>
+        <div class="pos"><div class="th"><svg width="40" height="26"><rect x="1" y="3" width="38" height="20" rx="2" fill="#7da8d6"/><rect x="5" y="9" width="22" height="3" fill="#fff"/><rect x="5" y="14" width="15" height="3" fill="#fff"/></svg></div>
+          <div class="t"><b>Наклейка «Расписание» 420×260</b><div>6 шт · по габариту, вылет 2 мм</div></div><span class="key">DEMO-103·F</span><span class="flag ok">готово к запуску</span></div>
+        <div class="pos"><div class="th"><svg width="40" height="18"><rect x="1" y="2" width="38" height="13" rx="2" fill="#9fd8a8"/><rect x="5" y="6" width="20" height="3" fill="#2f6b3d"/></svg></div>
+          <div class="t"><b>Этикетка «Абзац» 210×60</b><div>40 шт · по габариту</div></div><span class="key">DEMO-104·B</span><span class="flag mu">проверить: размер в бланке 210×62</span></div>
+      </div>
+
+      <div class="grp">
+        <div class="gh"><span class="c mat3">Самоклейка Прозрачная</span><span class="c q">Рулон ?</span><span class="c">С белилами</span><span class="c">УФ рулонный</span><span class="c">Плоттер · по контуру</span><span class="c">Без ламинации</span><span class="cnt">нанесение изнутри · зеркало</span></div>
+        <div class="pos"><div class="th"><svg width="40" height="28"><rect x="1" y="2" width="38" height="24" rx="3" fill="#e8eef5" stroke="#9ab" /><text x="20" y="18" font-size="10" text-anchor="middle" fill="#334" transform="scale(-1,1) translate(-40,0)">ЗЕРНО</text></svg></div>
+          <div class="t"><b>Наклейка на витрину «изнутри» 600×400</b><div>4 шт · белила под печатью · зеркальная печать</div></div><span class="key">DEMO-101·E</span><span class="flag wa">рулон?</span></div>
+      </div>
+
+      <div class="grp">
+        <div class="gh"><span class="c mat2">ПВХ 5 мм</span><span class="c">Лист 1600×2000</span><span class="c">Обычная</span><span class="c">Планшетный УФ</span><span class="c">Раскройщик · по габариту</span><span class="c">Без ламинации</span><span class="cnt">DEMO-103</span></div>
+        <div class="pos"><div class="th"><svg width="40" height="28"><rect x="1" y="4" width="38" height="20" rx="2" fill="#f2b880"/><rect x="5" y="9" width="28" height="4" fill="#7a3d12"/></svg></div>
+          <div class="t"><b>Табличка «Зал 2» 300×200</b><div>12 шт</div></div><span class="key">DEMO-103·A</span><span class="flag ok">готово к запуску</span></div>
+        <div class="pos"><div class="th"><svg width="40" height="28"><rect x="1" y="6" width="38" height="16" rx="2" fill="#f2b880"/><rect x="4" y="10" width="20" height="3" fill="#7a3d12"/></svg></div>
+          <div class="t"><b>Табличка «Расписание» 600×400</b><div>2 шт · макет 600×300 — другие пропорции</div></div><span class="key">DEMO-103·D</span><span class="flag wa">вопрос печатнику</span></div>
+      </div>
+
+      <div class="foot"><span>4 позиции готовы · 2 ждут ответа и в пакет не пойдут</span><span class="sp"></span><span class="btn pri">Сверстать сборку (4)</span></div>
+    </div>
+
+    <div class="right">
+      <div class="rh"><b>Помощник</b><div>2 вопроса печатнику · 1 вопрос у менеджера</div></div>
+      <div class="chat">
+        <div class="card q"><div class="k">DEMO-103 · вопрос печатнику</div>
+          <p>Табличка «Расписание» 600×400: в папке макет 600×300 — другие пропорции. Растянуть или обрезать?</p>
+          <div class="src">Проверил: папку проекта и архив, библиотеку клиента, картинки макетов — 600×400 нигде нет.</div>
+          <div class="opts"><div class="opt rec">Растянуть (превью)</div><div class="opt">Обрезать (превью)</div><div class="opt">Попросить у менеджера макет</div></div></div>
+        <div class="msg me">самоклейку на рулон 1270</div>
+        <div class="msg ai">Поставил рулон 1270 трём позициям «Самоклейка Белая» (DEMO-101·C, DEMO-103·F, DEMO-104·B). Группа пересобрана.</div>
+        <div class="card"><div class="k ok">Пакет 12 · готово</div>
+          <p>Самоклейка Белая · рулон 1270 × 1 840 мм · 166 шт · 3 проекта</p>
+          <div class="sheet"><div class="pv"><i style="width:22px;height:14px"></i><i style="width:22px;height:14px"></i><i style="width:14px;height:14px;border-radius:50%"></i><i style="width:14px;height:14px;border-radius:50%"></i><i style="width:14px;height:14px;border-radius:50%"></i><i style="width:30px;height:7px"></i><i style="width:30px;height:7px"></i><i style="width:14px;height:14px;border-radius:50%"></i><i style="width:14px;height:14px;border-radius:50%"></i></div>
+            <div class="src" style="margin:0">Проверка листа: всё легло, линий реза в печати нет. Файлы в папке заказа: печать PDF + рез CDR.</div></div>
+          <div class="opts" style="flex-direction:row"><span class="btn okb">Принять</span><span class="btn">Есть замечания</span></div></div>
+      </div>
+      <div class="inp"><span>Например: самоклейку на рулон 1270</span><b>➤</b></div>
+    </div>
+  </div>
+</div></div>
+</body></html>
