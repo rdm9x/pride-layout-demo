@@ -145,7 +145,7 @@ Check(ItemStatus.OnRestart(ItemStatus.Running) == ItemStatus.Error, "вёрст�
 Check(ItemStatus.Validation(1, [(ItemStatus.Ready, false)]) == "manager" && ItemStatus.Validation(0, [(ItemStatus.Ready, false)]) == "ok" && ItemStatus.Validation(0, [(ItemStatus.Reviewing, false)]) == "checking",
       "проект: «Ждём менеджера» → «Проверяется» → «Проверен, можно верстать»");
 var known = typeof(ItemStatus).GetFields().Where(f => f.IsLiteral).Select(f => (string)f.GetRawConstantValue()!).Append("").ToHashSet();
-Check(ItemStatus.Transitions.All(t => known.Contains(t.From) && known.Contains(t.To)), $"{ItemStatus.Transitions.Length} переходов, все между известными статусами");
+Check(ItemStatus.Transitions.All(t => known.Contains(t.From) && known.Contains(t.To)), $"переходов: {ItemStatus.Transitions.Length}, все между известными статусами");
 
 // ───────────── группы и имена ─────────────
 Console.WriteLine("группы и имена файлов (Grouping)");
